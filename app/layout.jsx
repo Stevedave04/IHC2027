@@ -21,10 +21,10 @@ export const metadata = {
   metadataBase: new URL(SITE_URL + '/'),
   title: {
     default: 'Irish Hypnotherapy Conference 2027 | Dublin · 16–18 April',
-    template: '%s | Irish Hypnotherapy Conference 2027',
+    template: '%s | IHC 2027',
   },
   description:
-    "Ireland's premier hypnotherapy conference, three days of world-class training, 40+ international speakers, workshops, CPD hours and the annual gala awards dinner in Dublin.",
+    "Ireland's hypnotherapy conference: three days of training with 40+ international speakers, workshops and the gala awards dinner. Dublin, 16 to 18 April 2027.",
   icons: {
     icon: [{ url: `${BASE}/favicon-48.png`, sizes: '48x48', type: 'image/png' }],
     apple: [{ url: `${BASE}/apple-touch-icon.png` }],

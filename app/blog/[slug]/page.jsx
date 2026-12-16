@@ -1,7 +1,11 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { POSTS, getPost } from '../../../lib/posts';
-import { SITE_URL } from '../../../lib/site';
+import { SITE_URL, metaDescription } from '../../../lib/site';
+
+/** Characters added by the ' | IHC 2027' title template. */
+const TEMPLATE_LEN = 11;
+const MAX_TITLE = 60;
 import '../blog.css';
 import './article.css';
 import { webpSources, PHOTO_WIDTHS } from '../../../lib/images';
@@ -15,10 +19,13 @@ export async function generateMetadata({ params }) {
   const post = getPost(slug);
   if (!post) return {};
   return {
-    title: post.title,
-    description: post.excerpt,
+    title: (() => {
+      const t = post.seoTitle || post.title;
+      return t.length + TEMPLATE_LEN > MAX_TITLE ? { absolute: t } : t;
+    })(),
+    description: metaDescription(post.excerpt),
     alternates: { canonical: `/blog/${post.slug}` },
-    openGraph: { title: post.title, description: post.excerpt, url: `/blog/${post.slug}`, type: 'article', images: [post.image.src] },
+    openGraph: { title: post.title, description: metaDescription(post.excerpt), url: `/blog/${post.slug}`, type: 'article', images: [post.image.src] },
   };
 }
 

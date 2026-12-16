@@ -288,6 +288,8 @@ footer{
 }
 .skip-link:focus{top:1rem}
 :focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* Button labels stay on one line */
+.btn-gold,.btn-outline,.exhibit-cta,.ticket-btn{white-space:nowrap}
 .nav-links a:focus-visible,.footer-links a:focus-visible{outline-offset:5px}
 
 

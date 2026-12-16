@@ -1,6 +1,9 @@
 import Link from 'next/link';
 
-export const metadata = { title: 'Page Not Found' };
+export const metadata = {
+  title: 'Page Not Found',
+  description: 'This page could not be found. Head back to the Irish Hypnotherapy Conference 2027 homepage.',
+};
 
 export default function NotFound() {
   return (

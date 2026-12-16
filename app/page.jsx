@@ -50,7 +50,7 @@ const EVENT_LD = {
   },
   image: [`${BASE}/og-2027.jpg`],
   description:
-    "Ireland's premier hypnotherapy conference, three days of world-class training, 40+ international speakers, workshops, CPD hours and the annual gala awards dinner in Dublin.",
+    "Ireland's hypnotherapy conference: three days of training with 40+ international speakers, workshops and the gala awards dinner. Dublin, 16 to 18 April 2027.",
   offers: TICKETS.map(t => ({
     '@type': 'Offer', name: t.name, price: String(t.price), priceCurrency: 'EUR', url: t.url,
     availability: 'https://schema.org/InStock', validFrom: '2026-01-01',

@@ -7,7 +7,7 @@ export default function About() {
     <div className="about-left">
       <div className="about-index reveal" aria-hidden="true">01</div>
       <blockquote className="about-pull reveal">
-        "Ireland's only conference where 200+ hypnotherapy professionals meet the world's leading voices, then go home better."
+        “Ireland’s only conference where 200+ hypnotherapy professionals meet the world’s leading voices, then go home better.”
       </blockquote>
       <p className="about-sub reveal">Irish Hypnotherapy Conference</p>
     </div>

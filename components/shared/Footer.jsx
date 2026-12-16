@@ -22,7 +22,7 @@ export default function Footer() {
             </p>
           </div>
           <div>
-            <h3 className="footer-col-title">Conference</h3>
+            <h2 className="footer-col-title">Conference</h2>
             <ul className="footer-links">
               <li><Link href="/#about">About</Link></li>
               <li><Link href="/#speakers">Speakers</Link></li>
@@ -32,7 +32,7 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <h3 className="footer-col-title">Tickets</h3>
+            <h2 className="footer-col-title">Tickets</h2>
             <ul className="footer-links">
               <li><Link href="/#tickets">Compare Passes</Link></li>
               <li><Link href="/speakers">Speakers</Link></li>
@@ -42,7 +42,7 @@ export default function Footer() {
             </ul>
           </div>
           <div>
-            <h3 className="footer-col-title">Information</h3>
+            <h2 className="footer-col-title">Information</h2>
             <ul className="footer-links">
               <li><Link href="/blog">Blog</Link></li>
               <li>

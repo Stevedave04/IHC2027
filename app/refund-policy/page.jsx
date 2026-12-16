@@ -88,7 +88,7 @@ export default function Page() {
       <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 7l10 7 10-7"/></svg>
       john@irishhypnotherapyconference.ie
     </a>
-    <p style={{fontSize:'.8rem',fontWeight:'300',color:'rgba(255,255,255,.68)',marginTop:'1.5rem',marginBottom:'.5rem',letterSpacing:'.1em',textTransform:'uppercase'}}>Please include in your email:</p>
+    <p style={{fontSize:'.8rem',fontWeight:'500',color:'rgba(255,255,255,.72)',marginTop:'1.5rem',marginBottom:'.5rem',letterSpacing:'.1em',textTransform:'uppercase'}}>Please include in your email:</p>
     <ul className="rp-contact-list">
       <li>Full name</li>
       <li>Ticket reference number</li>

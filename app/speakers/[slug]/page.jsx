@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { SPEAKERS, DAY_LABELS, getSpeaker, initials } from '../../../lib/speakers';
-import { BASE, SITE_URL, OG_IMAGE } from '../../../lib/site';
+import { BASE, SITE_URL, OG_IMAGE, metaDescription } from '../../../lib/site';
 import '../speakers.css';
 import { webpSources, SPEAKER_WIDTHS } from '../../../lib/images';
 
@@ -9,10 +9,11 @@ export function generateStaticParams() {
   return SPEAKERS.map(s => ({ slug: s.slug }));
 }
 
-const summary = s =>
+const summary = s => metaDescription(
   s.session
-    ? `${s.name} speaks at the Irish Hypnotherapy Conference 2027 in Dublin: ${s.session}.`
-    : `${s.name} is a confirmed speaker at the Irish Hypnotherapy Conference 2027 in Dublin, 16 to 18 April.`;
+    ? `${s.name} at the Irish Hypnotherapy Conference 2027, Dublin: ${s.session}.`
+    : `${s.name} is speaking at the Irish Hypnotherapy Conference 2027 in Dublin, 16 to 18 April.`,
+);
 
 export async function generateMetadata({ params }) {
   const { slug } = await params;

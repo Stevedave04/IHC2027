@@ -19,8 +19,8 @@ const ITEMS = [
     <>Yes. Clayton Hotel Liffey Valley is fully accessible with step-free access throughout, accessible restrooms, and designated parking. If you have specific accessibility requirements, please contact us in advance and we will ensure appropriate arrangements are in place.</>],
   ['Are there accommodation deals at the Clayton Hotel?',
     <>Delegate room rates are available at the conference venue. Mention the Irish Hypnotherapy Conference 2027 when booking direct with the hotel, or contact us for details of the room block arrangement once confirmed.</>],
-  ['Will the full speaker programme be announced before I book?',
-    <>Speakers are announced in phases, and the full 2027 schedule will be published once it is confirmed. More announcements will follow in the months leading up to April 2027. Sign up below to be notified as each announcement is made.</>],
+  ['Is the full programme available?',
+    <>Yes. The full 2027 programme is published, with the day, time and room for every session. See the <a href="#schedule">programme</a> above or <Link href="/speakers">browse all speakers</Link>. Small changes are possible before April.</>],
   ['Is there a student or early-career rate?',
     <>We offer a limited number of reduced-rate places for student hypnotherapists and those in their first year of practice. Please email <Mail /> with a brief note on your situation to enquire about availability.</>],
 ];
@@ -33,9 +33,31 @@ const SEARCH_TEXT = [
   'gala dinner saturday included full pass',
   'venue accessible clayton hotel liffey valley step-free restrooms parking accessibility',
   'accommodation deals clayton hotel delegate room rates booking',
-  'speaker programme announced phases keynote schedule announcements',
+  'full programme schedule published times rooms speakers keynote sessions',
   'student early-career rate reduced places first year practice email',
 ];
+
+// Plain-text answers for FAQPage structured data. Keep in step with ITEMS.
+const PLAIN_ANSWERS = [
+  'There are two passes. The Conference Only Pass (€400) gives you every session from Friday to Sunday, with tea and coffee throughout. The Full 3 Day Pass (€450) adds a buffet lunch each day, the Saturday Gala Dinner and the evening entertainment. Both are booked through our secure checkout.',
+  `Group bookings are welcome. For parties of 5 or more, please contact us directly at ${EMAIL} to discuss pricing and logistics.`,
+  'Full refunds are available up to 30 days before the conference. A 50% refund applies between 14 and 30 days prior. No refunds are issued within 14 days of the start date. Tickets are fully transferable at no extra charge.',
+  'The Saturday evening Gala Dinner is included in the Full 3 Day Pass (€450). It is not part of the Conference Only Pass.',
+  'Yes. Clayton Hotel Liffey Valley is fully accessible with step-free access throughout, accessible restrooms, and designated parking. If you have specific accessibility requirements, please contact us in advance and we will ensure appropriate arrangements are in place.',
+  'Delegate room rates are available at the conference venue. Mention the Irish Hypnotherapy Conference 2027 when booking direct with the hotel, or contact us for details of the room block arrangement once confirmed.',
+  'Yes. The full 2027 programme is published, with the day, time and room for every session. Small changes are possible before April.',
+  `We offer a limited number of reduced-rate places for student hypnotherapists and those in their first year of practice. Please email ${EMAIL} with a brief note on your situation to enquire about availability.`,
+];
+
+const FAQ_LD = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: ITEMS.map(([question], i) => ({
+    '@type': 'Question',
+    name: question,
+    acceptedAnswer: { '@type': 'Answer', text: PLAIN_ANSWERS[i] },
+  })),
+};
 
 export default function Faq() {
   const [open, setOpen] = useState(-1);
@@ -48,6 +70,7 @@ export default function Faq() {
 
   return (
     <section className="dark-section" id="faq" aria-labelledby="faq-hl">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_LD) }} />
       <div className="section-wrap">
         <div className="eyebrow reveal">Frequently Asked Questions</div>
         <h2 className="reveal" id="faq-hl" style={{ fontSize: 'clamp(2.2rem,4.5vw,4.5rem)', fontWeight: 300, fontStyle: 'italic', lineHeight: 1, letterSpacing: '-.02em', color: '#fff', marginBottom: 0 }}>

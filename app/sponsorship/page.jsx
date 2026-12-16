@@ -3,9 +3,9 @@ import { OG_IMAGE } from '../../lib/site';
 
 export const metadata = {
   title: "Sponsor IHC 2027",
-  description: "Partner with the Irish Hypnotherapy Conference 2027. Exhibition tables from \u20ac400, plus Bronze, Silver, Gold and Platinum sponsorship packages reaching 200+ hypnotherapy professionals in Dublin.",
+  description: "Partner with the Irish Hypnotherapy Conference 2027. Exhibition tables from \u20ac400 and sponsorship packages reaching 200+ hypnotherapy professionals in Dublin.",
   alternates: { canonical: '/sponsorship' },
-  openGraph: { title: "Sponsor IHC 2027", description: "Partner with the Irish Hypnotherapy Conference 2027. Exhibition tables from \u20ac400, plus Bronze, Silver, Gold and Platinum sponsorship packages reaching 200+ hypnotherapy professionals in Dublin.", url: '/sponsorship', images: [OG_IMAGE] },
+  openGraph: { title: "Sponsor IHC 2027", description: "Partner with the Irish Hypnotherapy Conference 2027. Exhibition tables from \u20ac400 and sponsorship packages reaching 200+ hypnotherapy professionals in Dublin.", url: '/sponsorship', images: [OG_IMAGE] },
 };
 
 export default function Page() {
@@ -175,7 +175,7 @@ export default function Page() {
   <div className="coc-commitment" role="complementary" aria-label="Get in touch about sponsorship">
     <span className="coc-commitment-label">Ready to Partner?</span>
     <p>All sponsorship and table enquiries are handled directly. Get in touch and we'll send you the full 2027 partner pack within 24 hours.</p>
-    <a href="mailto:john@irishhypnotherapyconference.ie?subject=IHC%202027%20Sponsorship%20Enquiry" className="btn-gold">Contact Us About Sponsorship</a>
+    <a href="mailto:john@irishhypnotherapyconference.ie?subject=IHC%202027%20Sponsorship%20Enquiry" className="btn-gold">Enquire Now</a>
   </div>
 
 </div>

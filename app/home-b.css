@@ -232,7 +232,7 @@
   color:#fff;transition:border-color .2s;
 }
 .faq-search input::placeholder{color:rgba(255,255,255,.68);font-style:italic}
-.faq-search input:focus{outline:none;border-color:var(--gold)}
+.faq-search input:focus{border-color:var(--gold)}
 .faq-no-results{margin-top:1rem;font-size:.95rem;font-style:italic;color:rgba(255,255,255,.74)}
 .faq-no-results a{color:var(--gold-text);border-bottom:1px solid var(--gold-rule)}
 .faq-grid{display:flex;flex-direction:column;gap:0;margin-top:3.5rem;border-top:1px solid rgba(255,255,255,.08)}
@@ -390,6 +390,7 @@
   border-bottom:1px solid rgba(196,154,40,.2);
   transition:color .2s,border-color .2s;
 }
+.contact-route a{display:inline-block;padding:.65rem 0}
 .contact-route a:hover{color:rgba(255,255,255,.95);border-color:var(--gold)}
 .contact-form{display:flex;flex-direction:column;gap:.85rem}
 .contact-row{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
@@ -530,8 +531,8 @@ textarea.contact-input{resize:vertical;min-height:120px}
   font-size:clamp(2.5rem,5vw,5rem);font-weight:300;font-style:italic;
   line-height:1;letter-spacing:-.02em;color:var(--text);margin-bottom:1rem;
 }
-.awards-intro{font-size:1rem;color:var(--muted);font-weight:300;max-width:50ch;margin-bottom:4rem}
+.awards-intro{font-size:1rem;color:var(--muted);font-weight:400;max-width:50ch;margin-bottom:4rem}
 .award-item{padding:2rem 0;border-top:1px solid var(--gold-rule)}
 .award-num{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-text);margin-bottom:.75rem}
 .award-title{font-size:1.4rem;font-weight:600;font-style:italic;margin-bottom:.6rem;color:var(--text)}
-.award-body{font-size:.9rem;color:var(--muted);font-weight:300;line-height:1.7}
+.award-body{font-size:.9rem;color:var(--muted);font-weight:400;line-height:1.7}

@@ -5,7 +5,7 @@ import './speakers.css';
 import { OG_IMAGE } from '../../lib/site';
 import { SPEAKER_COUNT } from '../../lib/event';
 
-const DESC = `Meet the ${SPEAKER_COUNT} confirmed speakers at the Irish Hypnotherapy Conference 2027, 16 to 18 April at Clayton Hotel Liffey Valley, Dublin. Keynotes from John Scanlon, Melissa Tiers and Mike Mandel.`;
+const DESC = `Meet the ${SPEAKER_COUNT} speakers at the Irish Hypnotherapy Conference 2027 in Dublin, 16 to 18 April. Keynotes from John Scanlon, Melissa Tiers and Mike Mandel.`;
 
 export const metadata = {
   title: '2027 Speakers',

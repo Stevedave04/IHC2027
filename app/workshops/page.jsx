@@ -4,7 +4,7 @@ import './workshops.css';
 import { webpSources, SPEAKER_WIDTHS } from '../../lib/images';
 
 const DESC =
-  'Pre and post-conference workshops at the Irish Hypnotherapy Conference 2027 in Dublin, including Procrastination Lab with Melissa Tiers. More workshops to be announced.';
+  'Pre and post-conference workshops at the Irish Hypnotherapy Conference 2027 in Dublin, including Procrastination Lab with Melissa Tiers.';
 
 const MELISSA_BOOKING = 'https://www.melissatiers.com/ireland';
 

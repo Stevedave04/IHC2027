@@ -122,7 +122,7 @@ export default function Schedule({ days: DAYS }) {
               onClick={() => setActive(i)}
               onKeyDown={e => onKey(e, i)}
             >
-              {day.label}
+              <span className="tab-day">{day.dayWord}</span>{day.short}
             </button>
           ))}
         </div>
