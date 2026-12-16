@@ -512,29 +512,9 @@ textarea.contact-input{resize:vertical;min-height:120px}
   .fts-grid{grid-template-columns:1fr;gap:3rem}
 }
 
-/* ── Provisional schedule notice ───────────────── */
-.sched-provisional{
-  margin:-2rem 0 2.5rem;max-width:62ch;
-  font-size:.95rem;line-height:1.6;
-  color:rgba(255,255,255,.72);
-}
-.sched-provisional span{
-  display:inline-block;margin-right:.6rem;
-  font-size:.72rem;font-weight:700;
-  letter-spacing:.16em;text-transform:uppercase;
-  color:var(--emerald);background:var(--gold);
-  padding:.25rem .6rem;vertical-align:.12em;
-}
-
-/* Schedule: TBC group + speaker links */
-.sched-group{
-  font-family:var(--f-sans);font-size:.72rem;font-weight:600;font-style:normal;
-  letter-spacing:.18em;text-transform:uppercase;color:var(--gold-text);
-  margin:3rem 0 .5rem;padding-top:1.5rem;border-top:1px solid var(--gold-rule);
-}
-.sched-speaker a{color:inherit;border-bottom:1px solid rgba(255,255,255,.18);transition:color .2s,border-color .2s}
-.sched-speaker a:hover{color:var(--gold-text);border-color:var(--gold)}
-.sched-provisional a{color:var(--gold-text);border-bottom:1px solid var(--gold-rule)}
+/* ── Programme intro ─────────────────────────── */
+.sched-intro{margin:-2rem 0 2.5rem;max-width:64ch;font-size:.95rem;line-height:1.6;color:rgba(255,255,255,.72)}
+.sched-intro a{color:var(--gold-text);border-bottom:1px solid var(--gold-rule)}
 
 /* ── Testimonial pause control ─────────────────── */
 .testi-pause{

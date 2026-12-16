@@ -89,6 +89,8 @@
 .prof-meta dt{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-text);margin-bottom:.25rem}
 .prof-meta dd{font-size:.95rem;color:rgba(255,255,255,.85)}
 .prof-note{font-size:.78rem;color:rgba(255,255,255,.68);margin-top:1.5rem}
+.prof-note + .prof-note{margin-top:.5rem}
+.prof-note a{color:var(--gold-text);border-bottom:1px solid var(--gold-rule)}
 .prof-actions{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;margin-top:2.5rem}
 .prof-back{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--parchment-3);padding:.7rem 0 .45rem;display:inline-block}
 .prof-back:hover{color:var(--gold-text);border-color:var(--gold)}

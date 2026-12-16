@@ -3,22 +3,76 @@
 import { useRef, useState } from 'react';
 import Link from 'next/link';
 
-function Row({ r }) {
+/** @typedef {ReturnType<typeof import('../../lib/programme').buildProgramme>[number]} Day */
+
+function SpeakerLink({ cell }) {
   return (
-    <div className="sched-row">
-      <div className="sched-time">{r.time}</div>
-      <div>
-        <div className="sched-title">{r.title}</div>
-        <div className="sched-speaker">
-          {r.slug ? <Link prefetch={false} href={`/speakers/${r.slug}`}>{r.speaker}</Link> : r.speaker}
-        </div>
-      </div>
-      <span className={`sched-type ${r.cls}`}>{r.tag}</span>
+    <Link prefetch={false} href={`/speakers/${cell.slug}`}>{cell.speaker}</Link>
+  );
+}
+
+function SlotTime({ slot, children }) {
+  return (
+    <div className="slot-time">
+      <span className="slot-start">{slot.start}</span>
+      {slot.end && <span className="slot-end">to {slot.end}</span>}
+      {children}
     </div>
   );
 }
 
-/** @param {{ days: ReturnType<typeof import('../../lib/programme').buildProgramme> }} props */
+function SessionCard({ cell, untitled }) {
+  return (
+    <article className={`sess-card${untitled ? ' is-untitled' : ''}`}>
+      <p className="sess-room">{cell.room}</p>
+      <h4 className="sess-title">{cell.title}</h4>
+      <p className="sess-speaker"><SpeakerLink cell={cell} /></p>
+    </article>
+  );
+}
+
+function Slot({ slot }) {
+  if (slot.kind === 'break') {
+    const social = Boolean(slot.note);
+    return (
+      <li className={`sched-slot is-break${social ? ' is-social' : ''}`}>
+        <SlotTime slot={slot} />
+        <p className="slot-break">
+          {slot.label}
+          {social && <span>{slot.note}</span>}
+        </p>
+      </li>
+    );
+  }
+
+  if (slot.kind === 'plenary') {
+    return (
+      <li className="sched-slot is-plenary">
+        <SlotTime slot={slot} />
+        <article className="sess-plenary">
+          <p className="sess-room">Keynote · All together in {slot.session.room}</p>
+          <h4 className="sess-title">{slot.session.title}</h4>
+          <p className="sess-speaker"><SpeakerLink cell={slot.session} /></p>
+        </article>
+      </li>
+    );
+  }
+
+  return (
+    <li className="sched-slot">
+      <SlotTime slot={slot}>
+        {slot.emerging && <span className="slot-tag">Emerging Voices</span>}
+      </SlotTime>
+      {slot.cells.map((cell, i) =>
+        cell
+          ? <SessionCard key={cell.slug} cell={cell} untitled={cell.title.endsWith('to be announced')} />
+          : <div key={`empty-${i}`} className="sess-empty" aria-hidden="true" />,
+      )}
+    </li>
+  );
+}
+
+/** @param {{ days: Day[] }} props */
 export default function Schedule({ days: DAYS }) {
   const [active, setActive] = useState(0);
   const tabRefs = useRef([]);
@@ -47,16 +101,19 @@ export default function Schedule({ days: DAYS }) {
         >
           Three days, one<br />extraordinary journey
         </h2>
-        <p className="sched-provisional reveal">
-          <span>Provisional programme</span> Sessions are confirmed; times and rooms are still being
-          finalised and may change. <Link href="/speakers">Browse all speakers</Link>.
+        <p className="sched-intro reveal">
+          Up to four rooms running side by side each morning, Emerging Voices sessions before lunch,
+          and everyone together in Room 1 for the closing keynote each afternoon. Small changes are
+          possible before April. <Link href="/speakers">Browse all speakers</Link>.
         </p>
 
         <div className="schedule-tabs reveal" role="tablist" aria-label="Conference days">
           {DAYS.map((day, i) => (
             <button
               key={day.label}
+              type="button"
               ref={el => (tabRefs.current[i] = el)}
+              id={`d${i + 1}-tab`}
               className={`sched-tab${i === active ? ' active' : ''}`}
               role="tab"
               aria-selected={i === active}
@@ -71,14 +128,24 @@ export default function Schedule({ days: DAYS }) {
         </div>
 
         {DAYS.map((day, i) => (
-          <div key={day.label} className={`schedule-panel${i === active ? ' active' : ''}`} id={`d${i + 1}`} role="tabpanel">
-            {day.timed.map(r => <Row r={r} key={r.time + r.title} />)}
-            {day.tbc.length > 0 && (
-              <>
-                <h3 className="sched-group">Also on {day.longLabel}, times to be confirmed</h3>
-                {day.tbc.map(r => <Row r={r} key={r.title} />)}
-              </>
-            )}
+          <div
+            key={day.label}
+            className={`schedule-panel${i === active ? ' active' : ''}`}
+            id={`d${i + 1}`}
+            role="tabpanel"
+            aria-labelledby={`d${i + 1}-tab`}
+            style={{ '--rooms': day.rooms.length }}
+          >
+            <h3 className="sr-only">{day.longLabel}</h3>
+            <div className="sched-head" aria-hidden="true">
+              <span>Time</span>
+              {day.rooms.map(r => (
+                <span key={r.name}>{r.name}{r.note && <em>{r.note}</em>}</span>
+              ))}
+            </div>
+            <ol className="sched-grid">
+              {day.slots.map(slot => <Slot slot={slot} key={slot.start + slot.kind} />)}
+            </ol>
           </div>
         ))}
       </div>

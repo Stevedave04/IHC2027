@@ -5,9 +5,9 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:ihc2027@irishhypnotherapyconference.ie
-DTSTAMP:20261116T090000Z
+DTSTAMP:20261216T090000Z
 DTSTART;TZID=Europe/Dublin:20270416T090000
-DTEND;TZID=Europe/Dublin:20270418T180000
+DTEND;TZID=Europe/Dublin:20270418T170000
 SUMMARY:Irish Hypnotherapy Conference 2027
 DESCRIPTION:Three days of hypnotherapy training in Dublin with more than 
  40 speakers\, workshops and the Saturday Gala Dinner.\nhttps://irishhypnot

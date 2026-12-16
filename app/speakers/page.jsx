@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import SpeakerDirectory from '../../components/speakers/SpeakerDirectory';
 import { SPEAKERS } from '../../lib/speakers';
 import './speakers.css';
@@ -26,8 +27,8 @@ export default function SpeakersPage() {
         <div className="spk-wrap">
           <p className="spk-intro">
             {SPEAKER_COUNT} speakers across three days and three rooms, from internationally known trainers
-            to practitioners presenting for the first time. Session times are being confirmed and will be
-            added as the programme is finalised.
+            to practitioners presenting for the first time. Every session's day, time and room is on the
+            speaker's page and in the <Link href="/#schedule">full programme</Link>.
           </p>
           <SpeakerDirectory speakers={SPEAKERS.map(({ bio, ...rest }) => rest)} />
         </div>

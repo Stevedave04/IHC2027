@@ -322,7 +322,7 @@ html.js .reveal.is-in,html.js .wipe.is-in{
    use the Cormorant display serif. */
 .hero-eyebrow,.page-eyebrow,.eyebrow,.cd-label,.nav-links a,.nav-logo-name,
 .footer-col-title,.footer-links a,.footer-policies a,.ticket-tier,
-.blog-cat,.contact-route-label,.exhibit-eyebrow,.sched-type{
+.blog-cat,.contact-route-label,.exhibit-eyebrow{
   font-family:var(--f-sans);
 }
 /* Short, large pull quotes keep the elegant italic serif as a deliberate accent */

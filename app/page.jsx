@@ -34,7 +34,7 @@ const EVENT_LD = {
   '@type': 'Event',
   name: 'Irish Hypnotherapy Conference 2027',
   startDate: '2027-04-16T09:00:00+01:00',
-  endDate: '2027-04-18T18:00:00+01:00',
+  endDate: '2027-04-18T17:00:00+01:00',
   eventStatus: 'https://schema.org/EventScheduled',
   eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
   location: {

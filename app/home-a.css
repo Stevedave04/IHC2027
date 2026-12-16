@@ -451,39 +451,76 @@ a.speaker-card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .schedule-panel{display:none}
 .schedule-panel.active{display:block}
 
-.sched-row{
+/* Timetable: one row per time slot, one column per room */
+.sched-head,.sched-slot{
   display:grid;
-  grid-template-columns:90px 1fr auto;
-  gap:2rem;align-items:baseline;
-  padding:1.4rem 0;
-  border-bottom:1px solid rgba(255,255,255,.05);
-  transition:background .15s;
+  grid-template-columns:8.5rem repeat(var(--rooms,3),minmax(0,1fr));
+  gap:1rem;
 }
-.sched-row:hover{background:rgba(255,255,255,.02);margin:0 -1rem;padding-left:1rem;padding-right:1rem}
-.sched-time{
-  font-size:.75rem;font-weight:600;
-  letter-spacing:.12em;color:var(--gold-text);
-  font-variant-numeric:tabular-nums;
+.sched-head{
+  padding-bottom:1rem;margin-bottom:.5rem;
+  border-bottom:1px solid var(--gold-rule);
+  font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;
+  color:rgba(255,255,255,.62);
 }
-.sched-title{
-  font-size:clamp(1.05rem,1.8vw,1.4rem);
-  font-weight:400;font-style:italic;
-  color:#fff;line-height:1.3;
+.sched-head em{display:block;margin-top:.2rem;font-style:normal;font-weight:400;letter-spacing:.08em;text-transform:none;color:var(--gold-text)}
+.sched-grid{list-style:none;margin:0;padding:0}
+.sched-slot{padding:1rem 0;border-bottom:1px solid rgba(255,255,255,.06);align-items:stretch}
+.slot-time{
+  font-size:.78rem;font-weight:600;letter-spacing:.08em;
+  color:var(--gold-text);font-variant-numeric:tabular-nums;
+  padding-top:1rem;line-height:1.5;
 }
-.sched-speaker{
-  font-size:.82rem;color:rgba(255,255,255,.62);
-  margin-top:.25rem;font-weight:400;
+.slot-tag{
+  display:block;width:max-content;margin-top:.6rem;
+  font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  color:var(--emerald);background:var(--gold);padding:.2rem .5rem;
 }
-.sched-type{
-  font-size:.72rem;font-weight:600;
-  letter-spacing:.14em;text-transform:uppercase;
-  padding:.3rem .75rem;border:1px solid;
-  white-space:nowrap;
+.sess-card,.sess-plenary{
+  position:relative;
+  padding:1rem 1.1rem 1.1rem;
+  background:rgba(255,255,255,.035);
+  border:1px solid rgba(255,255,255,.07);
+  border-top:2px solid rgba(196,154,40,.35);
+  transition:background var(--duration-fast,.15s),border-color var(--duration-fast,.15s),transform var(--duration-fast,.15s);
 }
-.t-key{border-color:rgba(196,154,40,.4);color:var(--gold-text)}
-.t-ws {border-color:rgba(100,160,120,.35);color:rgba(100,180,130,1)}
-.t-pan{border-color:rgba(140,140,200,.35);color:rgba(160,160,220,1)}
-.t-brk{border-color:rgba(255,255,255,.1);color:rgba(255,255,255,.68)}
+.sess-card:hover,.sess-card:focus-within{background:rgba(255,255,255,.06);border-top-color:var(--gold);transform:translateY(-2px)}
+.sess-room{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.62);margin:0 0 .5rem}
+.sess-title{
+  font-family:var(--f);font-size:clamp(1.02rem,1.3vw,1.2rem);
+  font-weight:400;font-style:italic;line-height:1.3;color:#fff;margin:0 0 .6rem;
+}
+.sess-card.is-untitled .sess-title{color:rgba(255,255,255,.6)}
+.sess-speaker{font-size:.85rem;margin:0;color:rgba(255,255,255,.78)}
+.sess-speaker a{color:inherit;border-bottom:1px solid rgba(255,255,255,.22);transition:color .2s,border-color .2s}
+.sess-speaker a:hover,.sess-speaker a:focus-visible{color:var(--gold-text);border-color:var(--gold)}
+/* stretch the speaker link over the whole card for a bigger target */
+.sess-speaker a::after{content:'';position:absolute;inset:0}
+.sess-empty{border:1px dashed rgba(255,255,255,.06)}
+.slot-start,.slot-end{display:block}
+.slot-end{font-weight:400;color:rgba(255,255,255,.6)}
+/* the column header names the room on wide screens; keep it for screen readers */
+@media(min-width:901px){
+  .sess-card .sess-room{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+}
+
+.sched-slot.is-break,.sched-slot.is-plenary{grid-template-columns:8.5rem minmax(0,1fr)}
+.sched-slot.is-break .slot-time{padding-top:0}
+.slot-break{
+  margin:0;font-size:.75rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
+  color:rgba(255,255,255,.55);
+}
+.sched-slot.is-break{padding:.85rem 0;background:repeating-linear-gradient(135deg,transparent 0 10px,rgba(255,255,255,.015) 10px 20px)}
+.sched-slot.is-social .slot-break{color:#fff;letter-spacing:.08em;text-transform:none;font-family:var(--f);font-style:italic;font-size:1.2rem;font-weight:400}
+.slot-break span{display:block;margin-top:.25rem;font-family:var(--f-sans);font-style:normal;font-size:.78rem;letter-spacing:.04em;color:rgba(255,255,255,.62)}
+.sess-plenary{
+  background:linear-gradient(120deg,rgba(196,154,40,.16),rgba(196,154,40,.04));
+  border:1px solid rgba(196,154,40,.35);border-top:2px solid var(--gold);
+  padding:1.4rem 1.6rem;
+}
+.sess-plenary .sess-room{color:var(--gold-text)}
+.sess-plenary .sess-title{font-size:clamp(1.3rem,2vw,1.8rem)}
+.sess-plenary .sess-speaker{font-size:.95rem}
 
 /* ── Tickets ──────────────────────────────────── */
 .tickets-grid{
@@ -616,16 +653,25 @@ a.speaker-card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
   .number-label{font-size:.72rem;letter-spacing:.12em}
 }
 
+/* ── Timetable stacks below tablet width: time first, then one card per room ── */
+@media(max-width:900px){
+  .sched-head{display:none}
+  .sched-slot,.sched-slot.is-break,.sched-slot.is-plenary{grid-template-columns:minmax(0,1fr);gap:.6rem}
+  .slot-time{padding-top:0;display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .5rem}
+  .slot-start,.slot-end{display:inline}
+  .slot-tag{margin-top:0}
+  .sess-empty{display:none}
+  .sched-slot{padding:1.4rem 0}
+}
+@media(min-width:601px) and (max-width:900px){
+  .sched-slot{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .sched-slot > .slot-time,.sched-slot > .slot-break,.sched-slot > .sess-plenary{grid-column:1 / -1}
+}
+
 /* ── Small screens: programme and countdown ────── */
 @media(max-width:600px){
   .schedule-tabs{margin-bottom:2rem}
   .sched-tab{flex:1;padding:.9rem .25rem;letter-spacing:.06em;text-align:center}
-  /* time and tag share the first line; the session sits underneath */
-  .sched-row{grid-template-columns:minmax(0,1fr) auto;gap:.5rem 1rem;align-items:center}
-  .sched-row > :nth-child(2){grid-column:1 / -1;grid-row:2}
-  .sched-row:hover{margin:0;padding-left:0;padding-right:0}
-  .sched-type{letter-spacing:.08em;padding:.25rem .6rem}
-  .sched-speaker a{display:inline-block;padding:.3rem 0}
 
   .countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.25rem;width:100%;max-width:340px}
   .cd-sep{display:none}
