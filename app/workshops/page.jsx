@@ -22,7 +22,6 @@ export default function Page() {
         <div className="page-header-ghost" aria-hidden="true">Workshops</div>
         <p className="page-eyebrow">Irish Hypnotherapy Conference 2027</p>
         <h1 className="page-title">Pre &amp; post-conference<br /><strong style={{ fontWeight: 700, fontStyle: 'normal' }}>workshops</strong></h1>
-        <div className="page-rule" aria-hidden="true"></div>
       </div>
 
       <main id="main">
@@ -80,7 +79,7 @@ export default function Page() {
           <div className="coc-commitment" role="complementary" aria-label="Conference passes">
             <span className="coc-commitment-label">The main conference</span>
             <p>
-              More than 40 sessions across three rooms, Friday 16 to Sunday 18 April. Conference passes start at €400.
+              More than 40 sessions across up to four rooms, Friday 16 to Sunday 18 April. Conference passes start at €400.
             </p>
             <Link href="/#tickets" className="btn-gold">Compare passes</Link>
           </div>

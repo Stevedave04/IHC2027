@@ -21,12 +21,11 @@ export default function SpeakersPage() {
         <div className="page-header-ghost" aria-hidden="true">Speakers</div>
         <p className="page-eyebrow">Dublin · 16–18 April 2027</p>
         <h1 className="page-title">The 2027<br /><strong style={{ fontWeight: 700, fontStyle: 'normal' }}>line-up</strong></h1>
-        <div className="page-rule" aria-hidden="true"></div>
       </div>
       <main id="main">
         <div className="spk-wrap">
           <p className="spk-intro">
-            {SPEAKER_COUNT} speakers across three days and three rooms, from internationally known trainers
+            {SPEAKER_COUNT} speakers across three days and up to four rooms, from internationally known trainers
             to practitioners presenting for the first time. Every session's day, time and room is on the
             speaker's page and in the <Link href="/#schedule">full programme</Link>.
           </p>

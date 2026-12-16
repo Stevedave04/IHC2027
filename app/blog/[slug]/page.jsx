@@ -60,7 +60,6 @@ export default async function ArticlePage({ params }) {
         <div className="page-header-ghost" aria-hidden="true">Éire</div>
         <p className="page-eyebrow">{post.category} &ensp;·&ensp; {post.dateLabel} &ensp;·&ensp; {post.readMins} min read</p>
         <h1 className="page-title article-title">{post.title}</h1>
-        <div className="page-rule" aria-hidden="true"></div>
       </header>
 
       <div className="article-hero">

@@ -80,7 +80,6 @@
   display:flex;align-items:center;justify-content:center;
   gap:1rem;
 }
-.testi-line{width:32px;height:1px;background:var(--gold-rule)}
 .testi-name{
   font-size:.75rem;letter-spacing:.18em;
   text-transform:uppercase;color:var(--gold-text);font-weight:500;

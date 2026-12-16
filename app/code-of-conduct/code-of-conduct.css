@@ -27,12 +27,6 @@
   color:#fff;line-height:.95;letter-spacing:-.02em;
   opacity:0;animation:fade-up .8s var(--ease) .2s forwards;
 }
-.page-rule{
-  width:1px;height:48px;
-  background:linear-gradient(to bottom,transparent,var(--gold),transparent);
-  margin:2.5rem auto 0;
-  opacity:0;animation:fade-up .7s var(--ease) .35s forwards;
-}
 
 /* ── Content layout ───────────────────────────── */
 .coc-wrap{

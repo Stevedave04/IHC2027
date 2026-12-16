@@ -22,7 +22,6 @@ export default function Tickets() {
               {t.featured && <span className="ticket-badge">Includes Gala Dinner</span>}
               <div className="ticket-tier">{t.tier}</div>
               <h3 className="ticket-name" id={`ticket-${t.id}`}>{t.name}</h3>
-              <div className="ticket-sep"></div>
               <div className="ticket-price"><sup>€</sup>{t.price}</div>
               <p className="ticket-period">per delegate · Friday to Sunday</p>
               <ul className="ticket-features">

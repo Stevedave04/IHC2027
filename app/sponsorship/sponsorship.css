@@ -3,7 +3,6 @@
 .page-header-ghost{position:absolute;font-size:clamp(6rem,14vw,14rem);font-weight:700;font-style:italic;color:rgba(255,255,255,.018);letter-spacing:-.04em;line-height:.85;user-select:none;pointer-events:none;top:50%;left:50%;transform:translate(-50%,-50%);white-space:nowrap;}
 .page-eyebrow{font-size:.72rem;font-weight:600;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-text);margin-bottom:1.25rem;opacity:0;animation:fade-up .7s var(--ease) .1s forwards;}
 .page-title{font-size:clamp(3rem,7vw,6.5rem);font-weight:400;font-style:italic;color:#fff;line-height:.95;letter-spacing:-.02em;opacity:0;animation:fade-up .8s var(--ease) .2s forwards;}
-.page-rule{width:1px;height:48px;background:linear-gradient(to bottom,transparent,var(--gold),transparent);margin:2.5rem auto 0;opacity:0;animation:fade-up .7s var(--ease) .35s forwards;}
 
 /* ── Content layout ───────────────────────────── */
 .sp-wrap{max-width:960px;margin:0 auto;padding:6rem 2.5rem 8rem;}
@@ -78,7 +77,6 @@
 .tier-price sup{font-size:.38em;vertical-align:super;font-style:normal;font-weight:400;color:var(--muted);}
 .tier-card.tier-featured .tier-price{color:#fff}
 .tier-card.tier-featured .tier-price sup{color:rgba(255,255,255,.62)}
-.tier-sep{width:28px;height:1px;background:var(--gold-rule);margin-bottom:1.25rem;}
 .tier-features{list-style:none;display:flex;flex-direction:column;gap:.6rem;margin-bottom:1.75rem;}
 .tier-feature{font-size:.95rem;font-weight:400;color:var(--text);padding-left:1.35rem;position:relative;line-height:1.55;}
 .tier-feature::before{content:'';position:absolute;left:0;top:.65em;width:6px;height:1px;background:var(--gold);}

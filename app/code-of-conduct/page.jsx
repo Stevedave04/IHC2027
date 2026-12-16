@@ -15,7 +15,6 @@ export default function Page() {
   <div className="page-header-ghost" aria-hidden="true">Conduct</div>
   <p className="page-eyebrow">Irish Hypnotherapy Conference 2027</p>
   <h1 className="page-title">Code of<br/><strong style={{fontWeight:'700',fontStyle:'normal'}}>Conduct</strong></h1>
-  <div className="page-rule" aria-hidden="true"></div>
 </div>
 
 

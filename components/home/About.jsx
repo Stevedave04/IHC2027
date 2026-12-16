@@ -9,7 +9,6 @@ export default function About() {
       <blockquote className="about-pull reveal">
         "Ireland's only conference where 200+ hypnotherapy professionals meet the world's leading voices, then go home better."
       </blockquote>
-      <div className="about-rule wipe"></div>
       <p className="about-sub reveal">Irish Hypnotherapy Conference</p>
     </div>
     <div className="about-right">
@@ -21,7 +20,7 @@ export default function About() {
         World-class training, honest peer conversation, and access to the researchers pushing this field forward, that is harder to find than it should be. IHC 2027 is where Irish practitioners come to close that gap. Three days, 40+ international speakers, and a community that understands exactly what you do.
       </p>
       <p className="about-body reveal">
-        The 2027 theme is <strong>Empowering Connections, Advancing Expertise, Embracing Clarity</strong>: our most ambitious programme to date, with more than 40 speakers across three rooms.
+        The 2027 theme is <strong>Empowering Connections, Advancing Expertise, Embracing Clarity</strong>: our most ambitious programme to date, with more than 40 speakers across up to four rooms.
       </p>
       <div className="about-pillars">
         <div className="pillar-row reveal">

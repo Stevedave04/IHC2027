@@ -27,12 +27,6 @@
   color:#fff;line-height:.95;letter-spacing:-.02em;
   opacity:0;animation:fade-up .8s var(--ease) .2s forwards;
 }
-.page-rule{
-  width:1px;height:48px;
-  background:linear-gradient(to bottom,transparent,var(--gold),transparent);
-  margin:2.5rem auto 0;
-  opacity:0;animation:fade-up .7s var(--ease) .35s forwards;
-}
 
 /* ── Blog layout ──────────────────────────────── */
 .blog-wrap{
@@ -107,10 +101,6 @@
   font-size:clamp(1.4rem,2.5vw,2rem);
   font-weight:400;font-style:italic;
   color:var(--emerald);
-}
-.blog-section-rule{
-  flex:1;height:1px;
-  background:var(--gold-rule);
 }
 
 /* ── Article grid ─────────────────────────────── */

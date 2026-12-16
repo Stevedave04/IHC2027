@@ -65,12 +65,10 @@ export default function Testimonials() {
           <div id="testi-container" aria-live={announce ? 'polite' : 'off'} aria-atomic="true">
             <blockquote className="testi-text" style={fade}>{q.text}</blockquote>
             <div className="testi-author">
-              <div className="testi-line" aria-hidden="true"></div>
               <div>
                 <div className="testi-name" style={fade}>{q.name}</div>
                 <div className="testi-role" style={fade}>{q.role}</div>
               </div>
-              <div className="testi-line" aria-hidden="true"></div>
             </div>
           </div>
           <nav className="testi-nav" aria-label="Testimonial navigation">

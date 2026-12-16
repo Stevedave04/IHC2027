@@ -20,7 +20,6 @@ export default function ApplyToSpeakPage() {
         <div className="page-header-ghost" aria-hidden="true">Speak</div>
         <p className="page-eyebrow">Call for Speakers</p>
         <h1 className="page-title">Apply to<br /><strong style={{ fontWeight: 700, fontStyle: 'normal' }}>speak in Dublin</strong></h1>
-        <div className="page-rule" aria-hidden="true"></div>
       </div>
 
       <main id="main">

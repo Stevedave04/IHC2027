@@ -15,7 +15,6 @@ export default function Page() {
   <div className="page-header-ghost" aria-hidden="true">Sponsor</div>
   <p className="page-eyebrow">Partner with IHC 2027</p>
   <h1 className="page-title">Reach Ireland's<br/><strong style={{fontWeight:'700',fontStyle:'normal'}}>Hypnotherapy Community</strong></h1>
-  <div className="page-rule" aria-hidden="true"></div>
 </div>
 
 <main id="main">
@@ -98,7 +97,6 @@ export default function Page() {
         <span className="tier-level">Bronze</span>
         <div className="tier-name">Bronze</div>
         <div className="tier-price"><sup>€</sup>500</div>
-        <div className="tier-sep"></div>
         <ul className="tier-features">
           <li className="tier-feature">Logo in the digital delegate programme</li>
           <li className="tier-feature">Social media mention (1 post per platform)</li>
@@ -112,7 +110,6 @@ export default function Page() {
         <span className="tier-level">Silver</span>
         <div className="tier-name">Silver</div>
         <div className="tier-price"><sup>€</sup>1,000</div>
-        <div className="tier-sep"></div>
         <ul className="tier-features">
           <li className="tier-feature">Everything in Bronze</li>
           <li className="tier-feature">Banner in the conference venue</li>
@@ -128,7 +125,6 @@ export default function Page() {
         <span className="tier-level">Gold</span>
         <div className="tier-name">Gold</div>
         <div className="tier-price"><sup>€</sup>2,000</div>
-        <div className="tier-sep" style={{background:'rgba(196,154,40,.4)'}}></div>
         <ul className="tier-features">
           <li className="tier-feature">Everything in Silver</li>
           <li className="tier-feature">Exhibition table included (full weekend)</li>
@@ -144,7 +140,6 @@ export default function Page() {
         <span className="tier-level">Platinum</span>
         <div className="tier-name">Platinum</div>
         <div className="tier-price"><sup>€</sup>4,000</div>
-        <div className="tier-sep"></div>
         <ul className="tier-features">
           <li className="tier-feature">Everything in Gold</li>
           <li className="tier-feature">Headline sponsor, named on all materials</li>

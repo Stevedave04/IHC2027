@@ -19,7 +19,6 @@ export default function Page() {
   <p className="page-eyebrow">Irish Hypnotherapy Conference 2027</p>
   <h1 className="page-title">Privacy<br/><strong style={{fontWeight:'700',fontStyle:'normal'}}>Policy</strong></h1>
   <p className="page-updated">Updated November 2026</p>
-  <div className="page-rule" aria-hidden="true"></div>
 </div>
 
 

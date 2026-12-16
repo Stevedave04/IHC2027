@@ -26,7 +26,6 @@ export default function Hero() {
         <span className="hero-line"><strong className="hero-line-inner">how you practise</strong></span>
       </h1>
       <p className="hero-year">Irish Hypnotherapy Conference &ensp;·&ensp; Dublin MMXXVII</p>
-      <div className="hero-rule" aria-hidden="true"></div>
 
       <div className="hero-actions">
         <a href="#tickets" className="btn-gold">Secure Your Place</a>

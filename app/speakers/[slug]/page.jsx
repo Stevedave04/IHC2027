@@ -58,7 +58,6 @@ export default async function SpeakerPage({ params }) {
         <div className="page-header-ghost" aria-hidden="true">{initials(s.name)}</div>
         <p className="page-eyebrow">{s.keynote ? 'Keynote Speaker' : 'Speaker'} · IHC 2027</p>
         <h1 className="page-title">{s.name}</h1>
-        <div className="page-rule" aria-hidden="true"></div>
       </div>
       <main id="main">
         <div className="prof-wrap">

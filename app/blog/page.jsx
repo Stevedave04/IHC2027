@@ -26,7 +26,6 @@ export default function Page() {
         <h1 className="page-title">
           Half the reason<br /><strong style={{ fontWeight: 700, fontStyle: 'normal' }}>to come</strong>
         </h1>
-        <div className="page-rule" aria-hidden="true"></div>
       </div>
 
       <main id="main">
@@ -52,7 +51,6 @@ export default function Page() {
 
           <div className="blog-section-head">
             <h2 className="blog-section-title">Plan Your Trip</h2>
-            <div className="blog-section-rule" aria-hidden="true"></div>
           </div>
 
           <div className="blog-grid" role="list">

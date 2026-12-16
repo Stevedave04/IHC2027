@@ -1,14 +1,12 @@
 
 /* ── How It Works ────────────────────────────── */
 .how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem;position:relative}
-.how-grid::before{content:'';position:absolute;top:2rem;left:calc(33.33% + 1.25rem);right:calc(33.33% + 1.25rem);height:1px;background:var(--gold-rule);pointer-events:none}
 .how-step{padding:2rem 0}
 .how-num{font-size:3.5rem;font-weight:400;font-style:italic;color:var(--gold-rule);line-height:1;margin-bottom:1rem;letter-spacing:-.03em}
 .how-title{font-size:1.25rem;font-weight:600;color:var(--emerald);margin-bottom:.75rem;line-height:1.2}
 .how-body{font-size:.95rem;font-weight:400;color:var(--muted);line-height:1.75}
 @media(max-width:768px){
   .how-grid{grid-template-columns:1fr;gap:0}
-  .how-grid::before{display:none}
   .how-step{border-top:1px solid var(--gold-rule);padding:1.75rem 0}}
 
 /* ── Hero ─────────────────────────────────────── */
@@ -76,13 +74,6 @@
   font-weight:400;letter-spacing:.26em;
   color:var(--gold-text);text-transform:uppercase;
   margin-bottom:1.75rem;text-wrap:balance;
-  
-}
-.hero-rule{
-  position:relative;z-index:1;
-  width:1px;height:32px;
-  background:linear-gradient(to bottom,transparent,var(--gold),transparent);
-  margin:0 auto 1.5rem;
   
 }
 .hero-actions{
@@ -183,7 +174,6 @@
   display:flex;align-items:center;gap:.75rem;
   margin-bottom:1.75rem;
 }
-.eyebrow::before{content:'';display:inline-block;width:28px;height:1px;background:var(--gold)}
 
 
 
@@ -239,11 +229,6 @@
   color:#fff;
   position:relative;z-index:1;
   margin-bottom:2.5rem;
-}
-.about-rule{
-  width:100%;height:1px;
-  background:var(--gold-rule);
-  margin-bottom:2rem;
 }
 .about-sub{
   font-size:.72rem;font-weight:500;
@@ -563,7 +548,7 @@ a.speaker-card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
   margin-bottom:.6rem;
 }
 .ticket-card.featured .ticket-name{color:#fff}
-.ticket-sep{width:32px;height:1px;background:var(--gold-rule);margin:1.5rem 0}
+.ticket-name + .ticket-price{margin-top:1.5rem}
 .ticket-price{
   font-size:clamp(3.5rem,5.5vw,5.5rem);
   font-weight:400;font-style:italic;
@@ -643,7 +628,6 @@ a.speaker-card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 /* ── Small screens: hero and stats ─────────────── */
 @media(max-width:768px){
   .hero{padding:6.5rem 1.5rem 3.5rem}
-  .hero-rule{display:none}
   .hero-eyebrow{margin-bottom:1rem}
   .hero-year{letter-spacing:.2em;margin-bottom:1.5rem}
   .hero-actions{gap:.75rem;margin-bottom:2.75rem}
@@ -700,7 +684,6 @@ a.speaker-card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
   .hero-line:nth-child(2) .hero-line-inner{animation-delay:.49s}
   .hero-line:nth-child(3) .hero-line-inner{animation-delay:.63s}
   .hero-year{animation:fade-up .7s var(--ease) .9s both}
-  .hero-rule{animation:hero-rule .7s var(--ease) 1s both;transform-origin:top}
   .hero-actions{animation:fade-up .8s var(--ease) 1.1s both}
   .countdown{animation:fade-up .8s var(--ease) 1.25s both}
   .add-cal{animation:hero-fade .7s ease-out 1.45s both}
@@ -708,5 +691,4 @@ a.speaker-card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @keyframes hero-drift{from{transform:scale(1.08)}}
 @keyframes hero-logo{from{opacity:0;transform:scale(.85)}}
 @keyframes hero-line{from{opacity:0;transform:translateY(110%)}}
-@keyframes hero-rule{from{opacity:0;transform:scaleY(0)}}
 @keyframes hero-fade{from{opacity:0}}
