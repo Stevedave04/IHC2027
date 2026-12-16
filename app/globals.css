@@ -35,7 +35,7 @@
 /* Dark surfaces: gold text uses the bright brand gold */
 .dark-section,.hero,.page-header,.nav,footer,.mobile-ticket-bar,.scroll-top,.skip-link,
 .exhibit-band,.ticket-card.featured,.mid-section,.accom-section,
-.fts-section,.prof-session,.tier-card.tier-featured,.coc-commitment,.pp-rights,.rp-contact,
+.prof-session,.tier-card.tier-featured,.coc-commitment,.pp-rights,.rp-contact,
 .rp-timeline-period,.blog-img-placeholder,.blog-newsletter,.article-cta,.table-hero,.apply-closed,
 .spk-filter button[aria-pressed="true"]{--gold-text:var(--gold)}
 

@@ -63,9 +63,9 @@ export default function Page() {
             <h2>How We Tested</h2>
             <p>
               In December 2026 we checked every page type with automated tests and by hand using a keyboard,
-              at screen widths from 320 to 1920 pixels, in Chrome. We have not yet tested with screen
-              readers such as VoiceOver, NVDA or TalkBack, or in Safari. We plan to do this before the
-              conference.
+              at screen widths from 320 to 1920 pixels, in Chrome and in WebKit, the engine behind Safari.
+              We have not yet tested with screen readers such as VoiceOver, NVDA or TalkBack. We plan to
+              do this before the conference.
             </p>
           </article>
 
@@ -77,11 +77,6 @@ export default function Page() {
                 <strong>Ticket shop.</strong> Tickets are bought through a separate online shop. We are
                 working to make checkout as accessible as this site, but we do not control every part of
                 it. If you have any difficulty booking, email us and we will book for you.
-              </li>
-              <li>
-                <strong>Speaker application form.</strong> When applications are open, the form is run by
-                JotForm, an outside service. If it does not work for you, email us and we will take your
-                application another way.
               </li>
               <li>
                 <strong>Links to other websites.</strong> We link to hotels, speakers&rsquo; own sites and

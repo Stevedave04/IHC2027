@@ -1,4 +1,3 @@
-import Link from 'next/link';
 import Countdown from './Countdown';
 import { BASE } from '../../lib/site';
 import { webpSources, HERO_WIDTHS, LOGO_SRC } from '../../lib/images';
@@ -29,7 +28,6 @@ export default function Hero() {
 
       <div className="hero-actions">
         <a href="#tickets" className="btn-gold">Secure Your Place</a>
-        <Link href="/apply-to-speak" className="btn-outline">Apply to Speak</Link>
       </div>
 
       <Countdown />

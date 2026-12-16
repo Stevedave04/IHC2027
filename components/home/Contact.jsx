@@ -1,6 +1,5 @@
 'use client';
 
-import Link from 'next/link';
 import { useRef, useState } from 'react';
 import NewsletterForm from '../shared/NewsletterForm';
 import { CONTACT_EMAIL as EMAIL, isValidEmail, sendForm } from '../../lib/contact';
@@ -80,10 +79,6 @@ export default function Contact() {
               <div className="contact-route">
                 <span className="contact-route-label">Sponsorship &amp; Partnerships</span>
                 <a href={`mailto:${EMAIL}?subject=Sponsorship%20Enquiry`}>{EMAIL}</a>
-              </div>
-              <div className="contact-route">
-                <span className="contact-route-label">Speaker Submissions</span>
-                <Link href="/apply-to-speak">Apply to speak online</Link>
               </div>
             </div>
             <div className="cta-inner" style={{ textAlign: 'left', alignItems: 'flex-start', padding: 0 }}>

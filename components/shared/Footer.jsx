@@ -38,7 +38,6 @@ export default function Footer() {
               <li><Link href="/speakers">Speakers</Link></li>
               <li><Link href="/#faq">Group Bookings</Link></li>
               <li><Link href="/refund-policy">Refunds</Link></li>
-              <li><Link href="/apply-to-speak">Apply to Speak</Link></li>
             </ul>
           </div>
           <div>
