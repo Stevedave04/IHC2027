@@ -57,7 +57,7 @@ export default async function SpeakerPage({ params }) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }} />
       <div className="page-header">
         <div className="page-header-ghost" aria-hidden="true">{initials(s.name)}</div>
-        <p className="page-eyebrow">{s.keynote ? 'Keynote Speaker' : 'Speaker'} · IHC 2027</p>
+        <p className="page-eyebrow">{s.keynote ? 'Joint Session Speaker' : 'Speaker'} · IHC 2027</p>
         <h1 className="page-title">{s.name}</h1>
       </div>
       <main id="main">
@@ -78,7 +78,7 @@ export default async function SpeakerPage({ params }) {
             )}
 
             <section className="prof-session" aria-labelledby="prof-session-hl">
-              <p className="prof-label">{s.keynote ? 'Keynote session' : 'Session'}</p>
+              <p className="prof-label">{s.keynote ? 'Joint session' : 'Session'}</p>
               <h2 className="prof-session-title" id="prof-session-hl">
                 {s.session || 'Session details to be announced'}
               </h2>

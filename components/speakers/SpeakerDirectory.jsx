@@ -7,7 +7,7 @@ import { webpSources, SPEAKER_WIDTHS } from '../../lib/images';
 
 const FILTERS = [
   { id: 'all', label: 'All speakers' },
-  { id: 'keynote', label: 'Keynotes' },
+  { id: 'keynote', label: 'Joint sessions' },
   { id: 1, label: DAY_LABELS[1].long },
   { id: 2, label: DAY_LABELS[2].long },
   { id: 3, label: DAY_LABELS[3].long },
@@ -46,7 +46,7 @@ export default function SpeakerDirectory({ speakers: SPEAKERS }) {
                 {s.photo
                   ? <img width="480" height="600" {...webpSources(s.photo, SPEAKER_WIDTHS)} sizes="(max-width:600px) 45vw, (max-width:1100px) 30vw, 290px" alt="" loading="lazy" />
                   : <span aria-hidden="true">{initials(s.name)}</span>}
-                {s.keynote && <span className="spk-key">Keynote</span>}
+                {s.keynote && <span className="spk-key">Joint session</span>}
               </span>
               <span className="spk-slot">{slotLabel(s)}</span>
               <span className="spk-name">{s.name}</span>

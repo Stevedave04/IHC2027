@@ -50,7 +50,7 @@ function Slot({ slot }) {
       <li className="sched-slot is-plenary">
         <SlotTime slot={slot} />
         <article className="sess-plenary">
-          <p className="sess-room">Keynote · All together in {slot.session.room}</p>
+          <p className="sess-room">Joint session · All together in {slot.session.room}</p>
           <h4 className="sess-title">{slot.session.title}</h4>
           <p className="sess-speaker"><SpeakerLink cell={slot.session} /></p>
         </article>
@@ -103,7 +103,7 @@ export default function Schedule({ days: DAYS }) {
         </h2>
         <p className="sched-intro reveal">
           Up to four rooms running side by side each morning, Emerging Voices sessions before lunch,
-          and everyone together in Room 1 for the closing keynote each afternoon. Small changes are
+          and everyone together in Room 1 for the closing joint session each afternoon. Small changes are
           possible before April. <Link href="/speakers">Browse all speakers</Link>.
         </p>
 

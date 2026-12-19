@@ -14,7 +14,7 @@ export default function HowItWorks() {
     <div className="how-step reveal">
       <div className="how-num" aria-hidden="true">02</div>
       <h3 className="how-title">Join us in Dublin</h3>
-      <p className="how-body">Arrive at Clayton Hotel Liffey Valley on 16 April, meet 200+ practitioners, and immerse yourself in three days of keynotes, workshops, and genuine connection.</p>
+      <p className="how-body">Arrive at Clayton Hotel Liffey Valley on 16 April, meet 200+ practitioners, and immerse yourself in three days of joint sessions, workshops, and genuine connection.</p>
     </div>
     <div className="how-step reveal">
       <div className="how-num" aria-hidden="true">03</div>

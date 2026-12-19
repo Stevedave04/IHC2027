@@ -23,15 +23,15 @@ const slotLabel = s => {
 function KeynoteCard({ s }) {
   const layout = KEYNOTE_LAYOUT[s.slug] || 'sp-wide';
   return (
-    <Link prefetch={false} href={`/speakers/${s.slug}`} className={`speaker-card ${layout} reveal`} aria-label={`${s.name}, keynote speaker. View profile`}>
+    <Link prefetch={false} href={`/speakers/${s.slug}`} className={`speaker-card ${layout} reveal`} aria-label={`${s.name}, joint session speaker. View profile`}>
       {s.photo && (
         <img width="480" height="600" {...webpSources(s.photo, SPEAKER_WIDTHS)} sizes="(max-width:768px) 50vw, 34vw" alt="" className="speaker-photo" aria-hidden="true" loading="lazy" />
       )}
       <span className="speaker-initial" aria-hidden="true">{initials(s.name)}</span>
       <div>
-        <div className="speaker-role">Keynote · {slotLabel(s)}</div>
+        <div className="speaker-role">Joint session · {slotLabel(s)}</div>
         <h3 className="speaker-name">{s.name}</h3>
-        <p className="speaker-spec">{s.session || 'Keynote session to be announced'}</p>
+        <p className="speaker-spec">{s.session || 'Joint session to be announced'}</p>
       </div>
       <div className="speaker-bio-reveal" aria-hidden="true">
         <p className="speaker-bio-text">{layout === 'sp-featured' ? s.bio : firstSentence(s.bio)}</p>

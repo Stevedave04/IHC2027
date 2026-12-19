@@ -143,7 +143,7 @@ export default function Page() {
         <ul className="tier-features">
           <li className="tier-feature">Everything in Gold</li>
           <li className="tier-feature">Headline sponsor, named on all materials</li>
-          <li className="tier-feature">Keynote session naming rights</li>
+          <li className="tier-feature">Joint session naming rights</li>
           <li className="tier-feature">Dedicated email to all 200+ delegates</li>
           <li className="tier-feature">Premium venue signage and backdrop</li>
           <li className="tier-feature">VIP Gala Dinner table (6 seats)</li>

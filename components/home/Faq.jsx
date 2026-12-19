@@ -33,7 +33,7 @@ const SEARCH_TEXT = [
   'gala dinner saturday included full pass',
   'venue accessible clayton hotel liffey valley step-free restrooms parking accessibility',
   'accommodation deals clayton hotel delegate room rates booking',
-  'full programme schedule published times rooms speakers keynote sessions',
+  'full programme schedule published times rooms speakers joint sessions',
   'student early-career rate reduced places first year practice email',
 ];
 
