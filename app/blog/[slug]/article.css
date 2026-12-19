@@ -107,3 +107,64 @@
   .article-pager{flex-direction:column}
   .pager-next{text-align:left;margin-left:0}
 }
+
+/* ── Byline, answer box, lists, FAQ, related ──── */
+.article-byline{
+  margin-top:1.4rem;
+  font-size:.82rem;font-weight:500;letter-spacing:.06em;
+  color:rgba(255,255,255,.72);
+}
+.article-hero{margin-left:auto;margin-right:auto}
+figure.article-hero{margin-top:0;margin-bottom:0}
+.article-hero--natural img{height:auto;max-height:none;aspect-ratio:auto}
+.article-caption{
+  margin-top:.75rem;
+  font-size:.85rem;line-height:1.5;color:var(--muted);
+}
+.article-notice{
+  font-size:.95rem;line-height:1.6;color:var(--text);
+  background:rgba(196,154,40,.12);
+  border:1px solid var(--gold-rule);
+  padding:1rem 1.25rem;margin-bottom:2rem;
+}
+.article-notice a,.article-related a:hover,.article-list a:hover{color:var(--gold-text)}
+.article-notice a{border-bottom:1px solid var(--gold-rule)}
+.article-answer{
+  background:var(--emerald);
+  color:#fff;
+  padding:1.6rem 1.75rem;
+  margin:0 0 3rem;
+}
+.article-answer-label{
+  display:block;margin-bottom:.6rem;
+  font-size:.72rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;
+  color:var(--gold);
+}
+.article-answer p{font-size:1.05rem;line-height:1.7;color:rgba(255,255,255,.92)}
+.article-list{list-style:none;margin:0 0 1.5rem;padding:0}
+.article-list li{
+  font-size:1.02rem;line-height:1.7;color:var(--text);
+  padding:.85rem 0;border-bottom:1px solid var(--gold-rule);
+}
+.article-list li:first-child{border-top:1px solid var(--gold-rule)}
+.article-list strong{color:var(--emerald);font-weight:600}
+.article-list a{border-bottom:1px solid var(--gold-rule);transition:color .2s}
+.article-faq{margin-top:3.5rem}
+.article-faq-item{margin-bottom:1.25rem}
+.article-faq-q{
+  font-family:var(--f-sans);font-size:1.05rem;font-weight:600;
+  color:var(--emerald);line-height:1.4;margin-bottom:.4rem;
+}
+.article-faq-item .article-p{margin-bottom:.5rem}
+.article-related{margin:3.5rem 0 2rem}
+.article-related ul{list-style:none;padding:0;margin:0}
+.article-related li{
+  display:flex;flex-direction:column;gap:.15rem;
+  padding:.9rem 0;border-bottom:1px solid var(--gold-rule);
+}
+.article-related li:first-child{border-top:1px solid var(--gold-rule)}
+.article-related a{font-family:var(--f);font-size:1.25rem;font-weight:600;line-height:1.3;color:var(--emerald);transition:color .2s}
+.article-related span{font-size:.82rem;color:var(--muted);letter-spacing:.04em}
+@media(max-width:600px){
+  .article-answer{padding:1.25rem}
+}

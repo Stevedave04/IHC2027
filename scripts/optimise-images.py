@@ -14,6 +14,8 @@ QUALITY = 78
 JOBS = [
     ('images/speakers/*.jpg', (240, 480)),
     ('images/dublin/*.jpg', (700, 1400)),
+    ('images/blog/14-things-to-do-dublin.jpg', (700, 1400)),
+    ('images/blog/delegates-2023.jpg', (700, 1024)),
     ('ihc2026.jpeg', (700, 800, 1400, 1600)),
     ('logo.png', (160,)),
 ]

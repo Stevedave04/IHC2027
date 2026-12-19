@@ -236,3 +236,5 @@
   margin-top:-2.5rem;
   border:1px solid var(--gold-rule);
 }
+
+.blog-grid + .blog-section-head{margin-top:3.5rem}
