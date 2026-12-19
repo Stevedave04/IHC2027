@@ -10,6 +10,8 @@ const ROSTER_SLUGS = [
   'giancarlo-russo', 'turan-mirza', 'chris-priebe',
 ];
 
+// Vertical focus for photos cropped into the wide landscape cards
+const PHOTO_FOCUS = { 'mike-mandel': 'center 34%' };
 const KEYNOTE_LAYOUT = { 'melissa-tiers': 'sp-featured', 'john-scanlon': 'sp-wide', 'mike-mandel': 'sp-wide' };
 
 const firstSentence = text => (text.match(/^.+?[.!?](\s|$)/) || [text])[0].trim();
@@ -25,7 +27,7 @@ function KeynoteCard({ s }) {
   return (
     <Link prefetch={false} href={`/speakers/${s.slug}`} className={`speaker-card ${layout} reveal`} aria-label={`${s.name}, joint session speaker. View profile`}>
       {s.photo && (
-        <img width="480" height="600" {...webpSources(s.photo, SPEAKER_WIDTHS)} sizes="(max-width:768px) 50vw, 34vw" alt="" className="speaker-photo" aria-hidden="true" loading="lazy" />
+        <img width="480" height="600" {...webpSources(s.photo, SPEAKER_WIDTHS)} sizes="(max-width:768px) 50vw, 34vw" alt="" className="speaker-photo" style={PHOTO_FOCUS[s.slug] ? { objectPosition: PHOTO_FOCUS[s.slug] } : undefined} aria-hidden="true" loading="lazy" />
       )}
       <span className="speaker-initial" aria-hidden="true">{initials(s.name)}</span>
       <div>
