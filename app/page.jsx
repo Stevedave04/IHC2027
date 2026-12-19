@@ -55,7 +55,7 @@ const EVENT_LD = {
     availability: 'https://schema.org/InStock', validFrom: '2026-01-01',
   })),
   performer: SPEAKERS.map(s => ({ '@type': 'Person', name: s.name, url: `${BASE}/speakers/${s.slug}` })),
-  organizer: { '@type': 'Organization', name: 'Irish Hypnotherapy Conference', url: 'https://irishhypnotherapyconference.ie' },
+  organizer: { '@type': 'Organization', name: 'Irish Hypnotherapy Conference', url: 'https://irishhypnotherapyconference.ie', founder: { '@type': 'Person', name: 'John Scanlon' } },
 };
 
 export default function Home() {

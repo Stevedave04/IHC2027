@@ -74,9 +74,8 @@ export default function Page() {
             <h2>Known Limitations</h2>
             <ul className="pp-list">
               <li>
-                <strong>Ticket shop.</strong> Tickets are bought through a separate online shop. We are
-                working to make checkout as accessible as this site, but we do not control every part of
-                it. If you have any difficulty booking, email us and we will book for you.
+                <strong>Ticket checkout.</strong> Tickets are bought on a payment page run by Stripe. We cannot
+                change how that page is built, though Stripe works to meet recognised accessibility standards. If you have any difficulty booking, email us and we will book for you.
               </li>
               <li>
                 <strong>Links to other websites.</strong> We link to hotels, speakers&rsquo; own sites and

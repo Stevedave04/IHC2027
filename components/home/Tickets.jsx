@@ -43,7 +43,7 @@ export default function Tickets() {
           ))}
         </div>
         <p className="ticket-note reveal">
-          Secure checkout on irishhypnotherapyconference.ie. Questions about group bookings? <Link href="/#contact">Get in touch</Link>.
+          Secure card payment through Stripe. Questions about group bookings? <Link href="/#contact">Get in touch</Link>.
         </p>
 
         <div className="exhibit-band reveal" role="region" aria-label="Exhibition table availability">
