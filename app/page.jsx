@@ -6,6 +6,7 @@ import Marquee from '../components/home/Marquee';
 import Numbers from '../components/home/Numbers';
 import About from '../components/home/About';
 import Speakers from '../components/home/Speakers';
+import JointSessions from '../components/home/JointSessions';
 import HowItWorks from '../components/home/HowItWorks';
 import Schedule from '../components/home/Schedule';
 import Tickets from '../components/home/Tickets';
@@ -67,6 +68,7 @@ export default function Home() {
       <Marquee />
       <Numbers />
       <About />
+      <JointSessions />
       <Speakers />
       <HowItWorks />
       <Schedule days={buildProgramme()} />

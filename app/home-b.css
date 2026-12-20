@@ -215,10 +215,6 @@
 /* ── Venue logo ───────────────────────────────── */
 .venue-logo-spin{}
 
-/* ── Speaker photo placeholder ─────────────────── */
-.speaker-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;opacity:.24;mix-blend-mode:multiply;transition:opacity .35s var(--ease)}
-.speaker-card:hover .speaker-photo{opacity:0}
-.sp-featured .speaker-photo{opacity:.3}
 
 /* ── Awards grid (CSS responsive) ──────────────── */
 .awards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
@@ -419,13 +415,6 @@ textarea.contact-input{resize:vertical;min-height:120px}
 
 /* ── Responsive ───────────────────────────────── */
 @media(max-width:1100px){
-  .speaker-grid{grid-template-columns:repeat(6,1fr)}
-  .sp-featured{grid-column:span 6;grid-row:span 1}
-  .sp-mid{grid-column:span 3}
-  .sp-small{grid-column:span 3}
-  .sp-wide{grid-column:span 6}
-  .sp-trio{grid-column:span 3}
-  .speaker-more{grid-column:span 3}
   .tickets-grid{grid-template-columns:1fr}
   .exhibit-band{grid-template-columns:1fr;text-align:left}
   .exhibit-right{text-align:left}
@@ -438,9 +427,6 @@ textarea.contact-input{resize:vertical;min-height:120px}
 }
 @media(max-width:768px){
   .section-wrap,.section-wrap-wide{padding:4rem 1.5rem}
-  .speaker-grid{grid-template-columns:1fr 1fr}
-  .sp-featured{grid-column:span 2}
-  .sp-mid,.sp-small,.sp-wide,.sp-trio,.speaker-more{grid-column:span 1}
   .countdown{gap:1.2rem}
   .cta-form{flex-direction:column}
   .speakers-header{grid-template-columns:1fr}
@@ -475,3 +461,32 @@ textarea.contact-input{resize:vertical;min-height:120px}
 .award-num{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-text);margin-bottom:.75rem}
 .award-title{font-size:1.4rem;font-weight:600;font-style:italic;margin-bottom:.6rem;color:var(--text)}
 .award-body{font-size:.9rem;color:var(--muted);font-weight:400;line-height:1.7}
+
+/* ── Joint sessions band ───────────────────────── */
+.joint-band{border-top:1px solid var(--gold-rule)}
+.joint-head{max-width:46rem;margin-bottom:3.5rem}
+.joint-hl{font-size:clamp(3rem,6vw,6.5rem);font-weight:400;line-height:.95;letter-spacing:-.02em;color:#fff;margin-bottom:1.5rem}
+.joint-hl em{font-style:italic;color:var(--gold-light)}
+.joint-intro{font-size:1.05rem;line-height:1.7;color:rgba(255,255,255,.78);max-width:36rem}
+.joint-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem}
+.joint-card{display:flex;flex-direction:column;color:inherit;text-decoration:none;border-top:2px solid var(--gold);background:var(--emerald-2);transition:background .3s,transform .3s var(--ease)}
+.joint-card:hover{background:var(--emerald-3)}
+.joint-card:focus-visible{outline:2px solid var(--gold-light);outline-offset:4px}
+.joint-photo{display:block;aspect-ratio:1;overflow:hidden;background:var(--emerald-3)}
+.joint-photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s var(--ease)}
+.joint-card:hover .joint-photo img{transform:scale(1.03)}
+.joint-body{display:flex;flex-direction:column;gap:.5rem;padding:1.75rem 1.75rem 2rem;flex:1}
+.joint-when{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.joint-name{font-size:clamp(1.9rem,2.6vw,2.6rem);font-weight:600;font-style:italic;line-height:1.05;letter-spacing:-.01em;color:#fff;margin-top:.25rem}
+.joint-title{font-size:1.15rem;font-weight:500;line-height:1.4;color:var(--gold-pale)}
+.joint-teaser{font-size:.95rem;line-height:1.65;color:rgba(255,255,255,.74);margin-top:.35rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.joint-cue{margin-top:auto;padding-top:1.25rem;display:inline-flex;align-items:center;gap:.6rem;font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.joint-cue svg{transition:transform .3s var(--ease)}
+.joint-card:hover .joint-cue svg{transform:translateX(4px)}
+@media(prefers-reduced-motion:reduce){.joint-photo img,.joint-cue svg{transition:none}.joint-card:hover .joint-photo img{transform:none}}
+@media(max-width:640px){
+  .joint-grid{grid-template-columns:1fr;gap:1.75rem;max-width:30rem}
+  .joint-head{margin-bottom:2.5rem}
+  .joint-photo{aspect-ratio:4/3}
+  .joint-photo img{object-position:50% 30% !important}
+}
