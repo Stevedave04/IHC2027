@@ -16,7 +16,7 @@ export default function Venue() {
       <div className="venue-feats reveal">
         <div className="venue-feat">Meeting Rooms, Up to 300 Delegates</div>
         <div className="venue-feat">Globe Restaurant &amp; Bar</div>
-        <div className="venue-feat">Overnight Parking €10</div>
+        <div className="venue-feat">Free Parking for Ticket Holders</div>
         <div className="venue-feat">Off M50 Motorway</div>
         <div className="venue-feat">20m Heated Swimming Pool</div>
         <div className="venue-feat">Accessible Bedrooms</div>
