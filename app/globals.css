@@ -58,8 +58,17 @@ main a{overflow-wrap:anywhere}
 a{color:inherit;text-decoration:none}
 button,input,textarea,select{font-family:var(--f-sans);border:none;background:none}
 
-/* Display serif reserved for large headlines; everything else is the sans */
-h1,h2,.hero-title,.page-title,.ticket-name,.testi-quote-mark{font-family:var(--f)}
+/* Display serif for headlines, large figures and names; everything else is the sans.
+   Only the serif has a real italic, so large italic text must be in this list or
+   the browser fakes the slant. */
+h1,h2,.hero-title,.page-title,.ticket-name,.testi-quote-mark,
+.hero-ghost,.page-header-ghost,.number-fig,.about-index,.about-pull,.joint-name,.how-num,
+.ticket-price,.ticket-bg-price,.exhibit-title,.exhibit-price,.award-title,.awards-elig-hl,
+.accom-card h3,.faq-q,.table-hero h3,.table-price,.sector-name,.tier-name,.tier-price,
+.coc-commitment p{font-family:var(--f)}
+/* Cormorant defaults to old-style figures, which look uneven in prices and stats */
+h1,h2,.number-fig,.about-pull,.how-num,.ticket-name,.ticket-price,.ticket-bg-price,.exhibit-title,.exhibit-price,
+.table-price,.tier-price,.mtb-price,.roster-more-num,.speakers-hl{font-variant-numeric:lining-nums}
 
 /* ── Grain overlay ────────────────────────────── */
 body::after{

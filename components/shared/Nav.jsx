@@ -7,7 +7,7 @@ import { LOGO_SRC } from '../../lib/images';
 const PRIMARY = [
   ['/#about', 'About'],
   ['/speakers', 'Speakers'],
-  ['/#schedule', 'Programme'],
+  ['/programme', 'Programme'],
   ['/#venue', 'Venue'],
   ['/blog', 'Blog'],
 ];

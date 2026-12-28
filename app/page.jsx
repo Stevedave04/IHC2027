@@ -4,6 +4,7 @@ import './home-b.css';
 import Hero from '../components/home/Hero';
 import Marquee from '../components/home/Marquee';
 import Numbers from '../components/home/Numbers';
+import PhotoBand from '../components/home/PhotoBand';
 import About from '../components/home/About';
 import Speakers from '../components/home/Speakers';
 import JointSessions from '../components/home/JointSessions';
@@ -67,11 +68,25 @@ export default function Home() {
       <Hero />
       <Marquee />
       <Numbers />
+      <PhotoBand
+        src="/images/atmosphere/full-room.jpg"
+        width={2000}
+        height={808}
+        alt="Delegates filling a conference room while a speaker presents at IHC 2025"
+        caption="IHC 2025, Dublin"
+      />
       <About />
       <JointSessions />
       <Speakers />
       <HowItWorks />
       <Schedule days={buildProgramme()} />
+      <PhotoBand
+        src="/images/atmosphere/attentive-audience.jpg"
+        width={2000}
+        height={921}
+        alt="Rows of delegates listening to a session at IHC 2025"
+        caption="Delegates at IHC 2025"
+      />
       <Tickets />
       <Testimonials />
       <Gallery />

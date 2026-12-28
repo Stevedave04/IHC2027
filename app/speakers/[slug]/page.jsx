@@ -88,7 +88,7 @@ export default async function SpeakerPage({ params }) {
                 <div><dt>Room</dt><dd>{s.room || 'TBC'}</dd></div>
               </dl>
               {s.emerging && <p className="prof-note">Part of the Emerging Voices sessions.</p>}
-              <p className="prof-note">Small changes to the programme are possible before April. <Link href="/#schedule">See the full programme</Link>.</p>
+              <p className="prof-note">Small changes to the programme are possible before April. <Link href="/programme">See the full programme</Link>.</p>
             </section>
 
             <div className="prof-actions">

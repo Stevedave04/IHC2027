@@ -27,7 +27,7 @@ export default function SpeakersPage() {
           <p className="spk-intro">
             {SPEAKER_COUNT} speakers across three days and up to four rooms, from internationally known trainers
             to practitioners presenting for the first time. Every session's day, time and room is on the
-            speaker's page and in the <Link href="/#schedule">full programme</Link>.
+            speaker's page and in the <Link href="/programme">full programme</Link>.
           </p>
           <SpeakerDirectory speakers={SPEAKERS.map(({ bio, ...rest }) => rest)} />
         </div>

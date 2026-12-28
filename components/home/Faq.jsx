@@ -20,7 +20,7 @@ const ITEMS = [
   ['Are there accommodation deals at the Clayton Hotel?',
     <>Delegate room rates are available at the conference venue. Mention the Irish Hypnotherapy Conference 2027 when booking direct with the hotel, or contact us for details of the room block arrangement once confirmed.</>],
   ['Is the full programme available?',
-    <>Yes. The full 2027 programme is published, with the day, time and room for every session. See the <a href="#schedule">programme</a> above or <Link href="/speakers">browse all speakers</Link>. Small changes are possible before April.</>],
+    <>Yes. The full 2027 programme is published, with the day, time and room for every session. See the <Link href="/programme">programme page</Link> or <Link href="/speakers">browse all speakers</Link>. Small changes are possible before April.</>],
   ['Is there a student or early-career rate?',
     <>We offer a limited number of reduced-rate places for student hypnotherapists and those in their first year of practice. Please email <Mail /> with a brief note on your situation to enquire about availability.</>],
 ];

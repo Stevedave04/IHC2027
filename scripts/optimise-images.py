@@ -21,6 +21,8 @@ JOBS = [
     ('images/blog/delegates-2023.jpg', (700, 1024)),
     ('images/eaph-accredited-member.jpg', (250,)),
     ('images/gallery/*.jpg', (700, 1400)),
+    ('images/atmosphere/*.jpg', (700, 1400, 2000)),
+    ('images/venue/*.jpg', (480, 800)),
     ('ihc2026.jpeg', (700, 800, 1400, 1600)),
     ('logo.png', (160,)),
 ]

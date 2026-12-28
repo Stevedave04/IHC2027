@@ -1,4 +1,4 @@
-import { webpSources } from '../../lib/images';
+import { webpSources, PHOTO_WIDTHS } from '../../lib/images';
 
 export default function About() {
   return (
@@ -12,6 +12,17 @@ export default function About() {
         “Ireland’s only conference where 200+ hypnotherapy professionals meet the world’s leading voices, then go home better.”
       </blockquote>
       <p className="about-sub reveal">Irish Hypnotherapy Conference</p>
+      <figure className="about-photo reveal">
+        <img
+          width="2000"
+          height="1294"
+          {...webpSources('/images/atmosphere/delegates-handshake.jpg', PHOTO_WIDTHS)}
+          sizes="(max-width:1100px) 92vw, 36vw"
+          alt="Two delegates shaking hands across the welcome desk while others look on"
+          loading="lazy"
+        />
+        <figcaption>At the welcome desk, IHC 2025</figcaption>
+      </figure>
     </div>
     <div className="about-right">
       <div className="eyebrow reveal">About the Conference</div>

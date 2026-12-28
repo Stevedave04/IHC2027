@@ -18,7 +18,7 @@
   color:var(--gold-text);margin-bottom:.5rem;
 }
 .exhibit-title{
-  font-size:clamp(1.4rem,2.5vw,2rem);font-weight:400;font-style:italic;
+  font-size:clamp(1.7rem,2.8vw,2.4rem);font-weight:400;font-style:italic;
   color:#fff;line-height:1.1;margin-bottom:.75rem;
 }
 .exhibit-body{
@@ -135,42 +135,9 @@
   display:flex;align-items:center;gap:.6rem;
 }
 .venue-feat::before{content:'';width:4px;height:4px;border-radius:50%;background:var(--gold);flex-shrink:0}
-.venue-card{
-  background:var(--parchment-2);
-  border:1px solid var(--parchment-3);
-  padding:3rem;
-  aspect-ratio:4/3;
-  display:flex;align-items:center;justify-content:center;
-  flex-direction:column;text-align:center;
-  gap:1.5rem;
-  position:relative;overflow:hidden;
-}
-.venue-card-bg-text{
-  position:absolute;font-size:10rem;font-weight:700;font-style:italic;
-  color:rgba(0,0,0,.04);letter-spacing:-.04em;
-  user-select:none;pointer-events:none;
-  line-height:.8;
-}
-.venue-logo{width:80px;height:80px;object-fit:contain;position:relative;z-index:1}
-.venue-name{
-  font-size:1.5rem;font-weight:600;font-style:italic;
-  color:var(--text);line-height:1.2;position:relative;z-index:1;
-}
-.venue-date{
-  font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;
-  color:var(--gold-text);font-weight:500;position:relative;z-index:1;
-}
-.venue-pin{
-  width:10px;height:10px;border-radius:50%;
-  background:var(--gold);
-  box-shadow:0 0 0 4px rgba(196,154,40,.15),0 0 20px rgba(196,154,40,.3);
-  animation:pin-pulse 2s ease-in-out infinite;
-  position:relative;z-index:1;
-}
-@keyframes pin-pulse{
-  0%,100%{box-shadow:0 0 0 0 rgba(196,154,40,.5)}
-  50%{box-shadow:0 0 0 12px rgba(196,154,40,0)}
-}
+.venue-photo{margin:0}
+.venue-photo img{display:block;width:100%;height:auto}
+.venue-photo figcaption{margin-top:.75rem;font-size:.85rem;color:var(--muted)}
 
 /* ── CTA ──────────────────────────────────────── */
 .cta-inner{
@@ -212,12 +179,9 @@
 .hc.bl{bottom:0;left:0;border-bottom:1px solid rgba(196,154,40,.38);border-left:1px solid rgba(196,154,40,.38)}
 .hc.br{bottom:0;right:0;border-bottom:1px solid rgba(196,154,40,.38);border-right:1px solid rgba(196,154,40,.38)}
 
-/* ── Venue logo ───────────────────────────────── */
-.venue-logo-spin{}
-
 
 /* ── Awards grid (CSS responsive) ──────────────── */
-.awards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.awards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;list-style:none}
 
 /* ── FAQ ──────────────────────────────────────── */
 .faq-search{margin-top:2.5rem}
@@ -244,7 +208,7 @@
   color:var(--gold-text);flex-shrink:0;padding-top:.15em;
 }
 .faq-q{
-  flex:1;font-size:clamp(1.05rem,1.8vw,1.3rem);
+  flex:1;font-size:clamp(1.35rem,2vw,1.6rem);
   font-weight:500;font-style:italic;
   color:rgba(255,255,255,.85);line-height:1.35;
   text-align:left;
@@ -293,7 +257,7 @@
   color:var(--gold-text);margin-bottom:.85rem;display:block;
 }
 .accom-card h3{
-  font-size:clamp(1.4rem,2.5vw,2rem);
+  font-size:clamp(1.7rem,2.8vw,2.4rem);
   font-weight:400;font-style:italic;
   color:#fff;line-height:1.1;margin-bottom:.75rem;
 }
@@ -354,8 +318,14 @@
   color:var(--muted);margin-top:.55rem;line-height:1.4;
 }
 @media(max-width:640px){
-  .gallery-grid{grid-template-columns:1fr;gap:1.75rem}
-  .gallery-item img{aspect-ratio:3 / 2}
+  /* swipeable strip: the next photo peeks in to show there is more */
+  .gallery-grid{
+    grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:84%;gap:1rem;
+    margin:2rem -1.5rem 0;padding:0 1.5rem .75rem;
+    overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 1.5rem;
+  }
+  .gallery-item{scroll-snap-align:start}
+  .gallery-feature{grid-column:auto}
   .gallery-feature img{aspect-ratio:3 / 2}
 }
 
@@ -437,9 +407,24 @@ textarea.contact-input{resize:vertical;min-height:120px}
   .contact-grid{grid-template-columns:1fr;gap:3rem}
   .contact-row{grid-template-columns:1fr}}
 
-/* ── Programme intro ─────────────────────────── */
-.sched-intro{margin:-2rem 0 2.5rem;max-width:64ch;font-size:.95rem;line-height:1.6;color:rgba(255,255,255,.72)}
-.sched-intro a{color:var(--gold-text);border-bottom:1px solid var(--gold-rule)}
+/* ── Programme highlights (full timetable lives on /programme) ── */
+.prog-intro{max-width:60ch;margin-bottom:3rem;font-size:1.05rem;line-height:1.7;color:rgba(255,255,255,.78)}
+.prog-days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3rem;list-style:none}
+.prog-day{border-top:2px solid var(--gold);padding-top:1.5rem}
+.prog-date{font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-text);margin-bottom:1rem}
+.prog-title{font-family:var(--f);font-size:clamp(1.7rem,2.3vw,2.3rem);font-weight:500;font-style:italic;line-height:1.1;color:#fff;margin-bottom:.6rem}
+.prog-who{font-size:.95rem;color:rgba(255,255,255,.78);margin-bottom:1.25rem}
+.prog-facts{list-style:none;font-size:.95rem;line-height:1.55;color:rgba(255,255,255,.72)}
+.prog-facts li{padding:.6rem 0;border-top:1px solid rgba(255,255,255,.1)}
+.prog-more{margin-top:3rem}
+@media(max-width:900px){.prog-days{grid-template-columns:1fr;gap:2.5rem}}
+
+/* ── Full-width photo bands ───────────────────── */
+/* Crops anchor to the bottom edge so the photographer's credit stays in frame */
+.photo-band{position:relative;margin:0;background:var(--emerald)}
+.photo-band img{display:block;width:100%;height:clamp(300px,42vw,680px);object-fit:cover;object-position:center bottom}
+.photo-band figcaption{position:absolute;left:0;bottom:0;padding:.6rem 1rem;background:var(--emerald);color:rgba(255,255,255,.85)}
+@media(max-width:768px){.photo-band figcaption{position:static;padding:.7rem 1.5rem}}
 
 /* ── Testimonial pause control ─────────────────── */
 .testi-pause{
@@ -459,10 +444,10 @@ textarea.contact-input{resize:vertical;min-height:120px}
 .awards-intro{font-size:1rem;color:var(--muted);font-weight:400;max-width:50ch;margin-bottom:4rem}
 .award-item{padding:2rem 0;border-top:1px solid var(--gold-rule)}
 .award-num{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-text);margin-bottom:.75rem}
-.award-title{font-size:1.4rem;font-weight:600;font-style:italic;margin-bottom:.6rem;color:var(--text)}
+.award-title{font-size:1.75rem;line-height:1.15;font-weight:600;font-style:italic;margin-bottom:.6rem;color:var(--text)}
 .award-body{font-size:.9rem;color:var(--muted);font-weight:400;line-height:1.7}
 .awards-elig{margin-top:4rem;padding-top:2.5rem;border-top:1px solid var(--gold-rule)}
-.awards-elig-hl{font-size:1.4rem;font-weight:600;font-style:italic;color:var(--text);margin-bottom:2rem}
+.awards-elig-hl{font-size:1.75rem;font-weight:600;font-style:italic;color:var(--text);margin-bottom:2rem}
 .elig-list{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
 .elig-item{margin:0}
 .elig-term{font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-text);margin-bottom:.6rem}

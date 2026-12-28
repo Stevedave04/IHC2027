@@ -1,4 +1,4 @@
-import { LOGO_SRC } from '../../lib/images';
+import { webpSources, VENUE_WIDTHS } from '../../lib/images';
 export default function Venue() {
   return (
     <>
@@ -24,13 +24,17 @@ export default function Venue() {
         <div className="venue-feat">Red Bean Roastery On Site</div>
       </div>
     </div>
-    <div className="venue-card reveal">
-      <div className="venue-card-bg-text" aria-hidden="true">IHC</div>
-      <img width="160" height="150" src={LOGO_SRC} loading="lazy" alt="" className="venue-logo" aria-hidden="true" />
-      <div className="venue-name">Clayton Hotel<br/>Liffey Valley</div>
-      <div className="venue-date">16–18 April 2027 · Dublin, Ireland</div>
-      <div className="venue-pin" aria-hidden="true"></div>
-    </div>
+    <figure className="venue-photo reveal">
+      <img
+        width="800"
+        height="505"
+        {...webpSources('/images/venue/clayton-liffey-valley.jpg', VENUE_WIDTHS)}
+        sizes="(max-width:1100px) 92vw, 44vw"
+        alt="The curved entrance of the Clayton Hotel Liffey Valley under a blue sky"
+        loading="lazy"
+      />
+      <figcaption>Clayton Hotel Liffey Valley, 16–18 April 2027</figcaption>
+    </figure>
   </div>
 </div>
 </section>

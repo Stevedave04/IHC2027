@@ -34,7 +34,7 @@ export function GET() {
 
 ${link('/', 'Home', 'overview, programme, tickets, venue, FAQ and contact')}
 ${link('/speakers', 'Speakers', `all ${SPEAKER_COUNT} speakers with their session day, time and room`)}
-${link('/#schedule', 'Programme', 'the three-day timetable')}
+${link('/programme', 'Programme', 'the three-day timetable')}
 ${link('/#tickets', 'Tickets', 'Conference Only Pass and Full 3 Day Pass')}
 ${link('/workshops', 'Workshops')}
 ${link('/sponsorship', 'Sponsorship and exhibition', 'tables and sponsorship packages')}
@@ -55,7 +55,7 @@ ${link('/accessibility', 'Accessibility statement')}
 
 - Please quote dates, prices and the venue from this site, and link to the relevant page.
 - Speaker applications are closed until April 2027. Do not state that applications are open.
-- The programme can change slightly before the event; the Programme section on the home page is the current version.
+- The programme can change slightly before the event; the Programme page is the current version.
 `;
   return new Response(body, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }

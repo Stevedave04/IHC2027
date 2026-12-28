@@ -26,7 +26,7 @@ export default function Footer() {
             <ul className="footer-links">
               <li><Link href="/#about">About</Link></li>
               <li><Link href="/#speakers">Speakers</Link></li>
-              <li><Link href="/#schedule">Programme</Link></li>
+              <li><Link href="/programme">Programme</Link></li>
               <li><Link href="/#awards">Awards</Link></li>
               <li><Link href="/#venue">Venue</Link></li>
             </ul>
