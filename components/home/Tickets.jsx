@@ -11,7 +11,7 @@ export default function Tickets() {
             Two passes.<br /><strong style={{ fontWeight: 700, fontStyle: 'normal' }}>Every session included.</strong>
           </h2>
           <p className="reveal" style={{ fontSize: '1rem', color: 'var(--muted)', marginTop: '1rem' }}>
-            Both passes cover all three days, 16 to 18 April 2027. The Full Pass adds lunch, the Gala Dinner and the evening entertainment.
+            Both passes cover all three days, 16 to 18 April 2027, with lunch each day. The Full Pass adds the Gala Dinner and the evening entertainment.
           </p>
         </div>
 

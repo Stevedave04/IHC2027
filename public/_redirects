@@ -5,8 +5,11 @@
 /llm.txt /llms.txt 301
 /14-things-to-do-around-dublin-while-youre-here-for-the-conference /blog/14-things-to-do-around-dublin 301
 /14-things-to-do-around-dublin-while-youre-here-for-the-conference/ /blog/14-things-to-do-around-dublin 301
-/irish-hypnotherapy-conference-2025-excitement-builds-as-speaker-selection-nears-completion /blog/irish-hypnotherapy-conference-2025-speaker-selection 301
-/irish-hypnotherapy-conference-2025-excitement-builds-as-speaker-selection-nears-completion/ /blog/irish-hypnotherapy-conference-2025-speaker-selection 301
+# 2025 speaker-selection post retired: old WordPress URL and the migrated slug both go to the blog index
+/irish-hypnotherapy-conference-2025-excitement-builds-as-speaker-selection-nears-completion /blog 301
+/irish-hypnotherapy-conference-2025-excitement-builds-as-speaker-selection-nears-completion/ /blog 301
+/blog/irish-hypnotherapy-conference-2025-speaker-selection /blog 301
+/blog/irish-hypnotherapy-conference-2025-speaker-selection/ /blog 301
 /category/hypnosis /blog 301
 /category/hypnosis/ /blog 301
 /author/ihcon /blog 301

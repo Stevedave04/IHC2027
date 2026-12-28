@@ -8,7 +8,7 @@ const Mail = () => <a href={`mailto:${EMAIL}`}>{EMAIL}</a>;
 
 const ITEMS = [
   ['What does a ticket include?',
-    <>There are two passes. The Conference Only Pass (€400) gives you every session from Friday to Sunday, with tea and coffee throughout. The Full 3 Day Pass (€450) adds a buffet lunch each day, the Saturday Gala Dinner and the evening entertainment. Both are booked through our secure checkout.</>],
+    <>There are two passes. The Conference Only Pass (€400) gives you every session from Friday to Sunday, with a buffet lunch on all three days and tea and coffee throughout. The Full 3 Day Pass (€450) adds the Saturday Gala Dinner and the evening entertainment. Both are booked through our secure checkout.</>],
   ['Are group bookings available, and is there a discount?',
     <>Group bookings are welcome. For parties of 5 or more, please contact us directly at <Mail /> to discuss pricing and logistics.</>],
   ['What is the refund and cancellation policy?',
@@ -39,7 +39,7 @@ const SEARCH_TEXT = [
 
 // Plain-text answers for FAQPage structured data. Keep in step with ITEMS.
 const PLAIN_ANSWERS = [
-  'There are two passes. The Conference Only Pass (€400) gives you every session from Friday to Sunday, with tea and coffee throughout. The Full 3 Day Pass (€450) adds a buffet lunch each day, the Saturday Gala Dinner and the evening entertainment. Both are booked through our secure checkout.',
+  'There are two passes. The Conference Only Pass (€400) gives you every session from Friday to Sunday, with a buffet lunch on all three days and tea and coffee throughout. The Full 3 Day Pass (€450) adds the Saturday Gala Dinner and the evening entertainment. Both are booked through our secure checkout.',
   `Group bookings are welcome. For parties of 5 or more, please contact us directly at ${EMAIL} to discuss pricing and logistics.`,
   'Full refunds are available up to 30 days before the conference. A 50% refund applies between 14 and 30 days prior. No refunds are issued within 14 days of the start date. Tickets are fully transferable at no extra charge.',
   'The Saturday evening Gala Dinner is included in the Full 3 Day Pass (€450). It is not part of the Conference Only Pass.',
