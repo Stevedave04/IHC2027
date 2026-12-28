@@ -33,8 +33,8 @@ export default function About() {
         <div className="pillar-row reveal">
           <span className="pillar-num">02</span>
           <div className="pillar-text">
-            <strong>CPD-Accredited Learning</strong>
-            <p>All sessions count towards your continuing professional development hours.</p>
+            <strong>CPD Through the EAPH</strong>
+            <p>Hours spent at the conference can be logged as CPD through the EAPH.</p>
           </div>
         </div>
         <div className="pillar-row reveal">

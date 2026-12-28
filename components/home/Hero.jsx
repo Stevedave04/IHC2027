@@ -24,6 +24,7 @@ export default function Hero() {
         <span className="hero-line"><span className="hero-line-inner">that reshape</span></span>
         <span className="hero-line"><strong className="hero-line-inner">how you practise</strong></span>
       </h1>
+      <p className="hero-tagline">Three days in Dublin. Learn, connect and belong.</p>
       <p className="hero-year">Irish Hypnotherapy Conference &ensp;·&ensp; Dublin MMXXVII</p>
 
       <div className="hero-actions">

@@ -6,7 +6,7 @@ import { SPEAKERS, KEYNOTES, getSpeaker, initials } from '../../lib/speakers';
 /** Names shown in the homepage roster strip, in display order. */
 const ROSTER_SLUGS = [
   'sheila-granger', 'adam-cox', 'kate-beaven-marks', 'hansruedi-wipf',
-  'lori-hammond', 'cara-robins', 'ronia-fraser', 'fabian-wesselink',
+  'lori-hammond', 'cara-robins', 'ronia-fraser', 'tracey-mcgill',
   'giancarlo-russo', 'turan-mirza', 'chris-priebe',
 ];
 

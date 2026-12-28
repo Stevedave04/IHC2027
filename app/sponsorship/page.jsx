@@ -101,7 +101,6 @@ export default function Page() {
           <li className="tier-feature">Logo in the digital delegate programme</li>
           <li className="tier-feature">Social media mention (1 post per platform)</li>
           <li className="tier-feature">Name listing on IHC 2027 website</li>
-          <li className="tier-feature">1 complimentary conference ticket</li>
         </ul>
         <a href="mailto:john@irishhypnotherapyconference.ie?subject=Bronze%20Sponsorship%20Enquiry" className="tier-cta">Enquire</a>
       </div>

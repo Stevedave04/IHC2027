@@ -68,6 +68,12 @@
   
 }
 .hero-title strong{font-weight:700;font-style:normal}
+.hero-tagline{
+  position:relative;z-index:1;
+  font-size:clamp(1.05rem,2.2vw,1.5rem);
+  font-weight:400;color:rgba(255,255,255,.88);
+  letter-spacing:.005em;margin-bottom:1rem;text-wrap:balance;
+}
 .hero-year{
   position:relative;z-index:1;
   font-size:clamp(.9rem,1.5vw,1.4rem);
@@ -616,7 +622,8 @@
   .hero-line:nth-child(1) .hero-line-inner{animation-delay:.35s}
   .hero-line:nth-child(2) .hero-line-inner{animation-delay:.49s}
   .hero-line:nth-child(3) .hero-line-inner{animation-delay:.63s}
-  .hero-year{animation:fade-up .7s var(--ease) .9s both}
+  .hero-tagline{animation:fade-up .8s var(--ease) .82s both}
+  .hero-year{animation:fade-up .7s var(--ease) 1s both}
   .hero-actions{animation:fade-up .8s var(--ease) 1.1s both}
   .countdown{animation:fade-up .8s var(--ease) 1.25s both}
   .add-cal{animation:hero-fade .7s ease-out 1.45s both}
