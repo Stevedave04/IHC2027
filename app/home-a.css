@@ -111,7 +111,7 @@
   margin-top:1.5rem;
   font-size:.72rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;
   color:rgba(255,255,255,.8);border-bottom:1px solid var(--gold-rule);
-  padding:.75rem 0 .5rem;margin-top:.75rem;transition:color .2s,border-color .2s;
+  padding:1.1rem 0 .5rem;margin-top:.75rem;transition:color .2s,border-color .2s;
   
 }
 .add-cal:hover{color:var(--gold-text);border-color:var(--gold)}
@@ -285,7 +285,7 @@
   font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;
   font-weight:600;color:var(--gold-text);
   display:flex;align-items:center;gap:.6rem;
-  white-space:nowrap;padding:.75rem 0 .5rem;
+  white-space:nowrap;padding:1.1rem 0 .5rem;
   border-bottom:1px solid var(--gold-rule);
   transition:border-color .2s;
 }

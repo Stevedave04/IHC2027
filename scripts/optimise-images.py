@@ -13,6 +13,9 @@ QUALITY = 78
 # (glob relative to public/, widths to generate)
 JOBS = [
     ('images/speakers/*.jpg', (240, 480)),
+    # Joint-session portraits with hi-res originals also get a 720 variant.
+    ('images/speakers/john-scanlon.jpg', (720,)),
+    ('images/speakers/melissa-tiers.jpg', (720,)),
     ('images/dublin/*.jpg', (700, 1400)),
     ('images/blog/14-things-to-do-dublin.jpg', (700, 1400)),
     ('images/blog/delegates-2023.jpg', (700, 1024)),

@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { webpSources, SPEAKER_WIDTHS } from '../../lib/images';
+import { webpSources, SPEAKER_WIDTHS, JOINT_WIDTHS } from '../../lib/images';
 import { KEYNOTES, DAY_LABELS } from '../../lib/speakers';
 
 // Square crop focus for each portrait (the source photos are different shapes)
@@ -8,6 +8,9 @@ const PHOTO_FOCUS = {
   'melissa-tiers': '50% 50%',
   'mike-mandel': '50% 14%',
 };
+
+// Slugs whose original is large enough for a 720 variant (see scripts/optimise-images.py).
+const HIRES_PHOTOS = new Set(['john-scanlon', 'melissa-tiers']);
 
 const firstSentence = text => (text.match(/^.+?[.!?](\s|$)/) || [text])[0].trim();
 
@@ -22,7 +25,7 @@ function JointCard({ s }) {
     <Link prefetch={false} href={`/speakers/${s.slug}`} className="joint-card reveal">
       <span className="joint-photo">
         {s.photo && (
-          <img width="480" height="480" {...webpSources(s.photo, SPEAKER_WIDTHS)} sizes="(max-width:768px) 90vw, 30vw" alt={`Portrait of ${s.name}`} style={{ objectPosition: PHOTO_FOCUS[s.slug] || 'center top' }} loading="lazy" />
+          <img width="480" height="480" {...webpSources(s.photo, HIRES_PHOTOS.has(s.slug) ? JOINT_WIDTHS : SPEAKER_WIDTHS)} sizes="(max-width:768px) 90vw, 30vw" alt={`Portrait of ${s.name}`} style={{ objectPosition: PHOTO_FOCUS[s.slug] || 'center top' }} loading="lazy" />
         )}
       </span>
       <span className="joint-body">

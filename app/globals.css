@@ -27,7 +27,6 @@
   --ink:   #0A0E08;
   --text:  #1C1F14;
   --muted: #4E4A3E;
-  --faint: #8A8275;
 
   --ease: cubic-bezier(0.16,1,0.3,1);
 }
@@ -117,7 +116,7 @@ body::after{
   transition:background .2s,border-color .2s !important;
 }
 .nav-ticket:hover{background:var(--gold);color:var(--emerald) !important;border-color:var(--gold)}
-.nav-hamburger{display:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:44px;height:44px;margin-right:-11px;order:3;cursor:pointer;position:relative;z-index:101}
+.nav-hamburger{display:none;flex:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:44px;min-width:44px;height:44px;margin-right:-11px;order:3;cursor:pointer;position:relative;z-index:101}
 .nav-hamburger span{display:block;width:22px;height:1px;background:rgba(255,255,255,.85);transition:transform .3s,opacity .3s}
 /* animate to × when open */
 .nav[data-open] .nav-hamburger span:nth-child(1){transform:translateY(3px) rotate(45deg)}

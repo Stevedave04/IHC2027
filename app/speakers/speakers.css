@@ -33,8 +33,9 @@
 .spk-intro{max-width:62ch;margin:0 auto 2.5rem;text-align:center;font-size:1.05rem;line-height:1.75;color:var(--muted)}
 .spk-filter{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-bottom:3rem}
 .spk-filter button{
+  display:inline-flex;align-items:center;justify-content:center;min-height:44px;
   font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
-  padding:.65rem 1.15rem;border:1px solid var(--parchment-3);color:var(--muted);
+  padding:.5rem 1.15rem;border:1px solid var(--parchment-3);color:var(--muted);
   background:transparent;cursor:pointer;transition:border-color .2s,color .2s,background .2s;
 }
 .spk-filter button:hover{border-color:var(--gold);color:var(--text)}
