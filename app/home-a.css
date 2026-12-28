@@ -271,6 +271,8 @@
 }
 .pillar-text strong{display:block;font-size:1rem;font-weight:500;color:#fff;margin-bottom:.2rem}
 .pillar-text p{font-size:.9rem;color:rgba(255,255,255,.68);line-height:1.6;font-weight:400}
+.about-accred{margin:2.25rem 0 0}
+.about-accred img{display:block;width:250px;max-width:100%;height:auto;border-radius:6px}
 
 /* ── Speakers ─────────────────────────────────── */
 .speakers-header{

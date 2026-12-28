@@ -19,6 +19,8 @@ JOBS = [
     ('images/dublin/*.jpg', (700, 1400)),
     ('images/blog/14-things-to-do-dublin.jpg', (700, 1400)),
     ('images/blog/delegates-2023.jpg', (700, 1024)),
+    ('images/eaph-accredited-member.jpg', (250,)),
+    ('images/gallery/*.jpg', (700, 1400)),
     ('ihc2026.jpeg', (700, 800, 1400, 1600)),
     ('logo.png', (160,)),
 ]

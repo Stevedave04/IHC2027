@@ -1,3 +1,5 @@
+import { webpSources } from '../../lib/images';
+
 export default function About() {
   return (
     <>
@@ -34,7 +36,7 @@ export default function About() {
           <span className="pillar-num">02</span>
           <div className="pillar-text">
             <strong>CPD Through the EAPH</strong>
-            <p>Hours spent at the conference can be logged as CPD through the EAPH.</p>
+            <p>Hours spent at the conference can be logged as CPD through the European Association of Professional Hypnotherapists (EAPH).</p>
           </div>
         </div>
         <div className="pillar-row reveal">
@@ -45,6 +47,15 @@ export default function About() {
           </div>
         </div>
       </div>
+      <figure className="about-accred reveal">
+        <img
+          width="250"
+          height="87"
+          {...webpSources('/images/eaph-accredited-member.jpg', [250])}
+          alt="European Association of Professional Hypnotherapists, Accredited Member"
+          loading="lazy"
+        />
+      </figure>
     </div>
   </div>
 </div>
