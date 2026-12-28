@@ -148,7 +148,9 @@
 .marquee-band:hover .marquee-track{animation-play-state:paused}
 /* the track holds two copies of the items, so -50% loops seamlessly */
 @keyframes marquee{to{transform:translateX(-50%)}}
-@media(max-width:768px){.marquee-track{animation-duration:70s}}
+/* The track width is content-driven, so the same speed crosses a narrow phone
+   screen much faster. Slow it right down on small screens so it reads as a calm drift. */
+@media(max-width:768px){.marquee-track{animation-duration:120s}}
 
 .marquee-item{
   padding:0 2.5rem;
