@@ -9,8 +9,8 @@ export default function Accommodation() {
     <div className="accom-card reveal">
       <span className="accom-badge">Official Conference Hotel</span>
       <h3>Clayton Hotel<br/>Liffey Valley</h3>
-      <p>Stay at the conference venue itself, no commute, no stress. Deluxe rooms, family suites, and accessible bedrooms available. All guests enjoy complimentary use of the 20m heated pool, gym, jacuzzi, and steam room. Parking is included at no charge for conference ticket holders. Book direct and save 10% every night.</p>
-      <div className="accom-detail">Book direct at claytonhotels.com · Mention IHC 2027 for delegate enquiries</div>
+      <p>Stay at the conference venue itself, no commute, no stress. Deluxe rooms, family suites, and accessible bedrooms available. All guests enjoy complimentary use of the 20m heated pool, gym, jacuzzi, and steam room. Parking is included at no charge for conference ticket holders.</p>
+      <div className="accom-detail">Book directly and use code <strong>hypn120427</strong> for exclusive accommodation rates for IHC27 attendees</div>
       <a href="https://www.claytonhotels.com/liffey-valley/" className="accom-link" target="_blank" rel="noopener">
         Book at Clayton Hotels
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>

@@ -18,7 +18,7 @@ const ITEMS = [
   ['Is the venue fully accessible?',
     <>Yes. Clayton Hotel Liffey Valley is fully accessible with step-free access throughout, accessible restrooms, and designated parking. If you have specific accessibility requirements, please contact us in advance and we will ensure appropriate arrangements are in place.</>],
   ['Are there accommodation deals at the Clayton Hotel?',
-    <>Delegate room rates are available at the conference venue. Mention the Irish Hypnotherapy Conference 2027 when booking direct with the hotel, or contact us for details of the room block arrangement once confirmed.</>],
+    <>Yes. Book directly with the Clayton Hotel Liffey Valley and use code hypn120427 for exclusive accommodation rates for IHC27 attendees.</>],
   ['Is the full programme available?',
     <>Yes. The full 2027 programme is published, with the day, time and room for every session. See the <Link href="/programme">programme page</Link> or <Link href="/speakers">browse all speakers</Link>. Small changes are possible before April.</>],
   ['Is there a student or early-career rate?',
@@ -32,7 +32,7 @@ const SEARCH_TEXT = [
   'refund cancellation policy 30 days 50% 14 days transferable',
   'gala dinner saturday included full pass',
   'venue accessible clayton hotel liffey valley step-free restrooms parking accessibility',
-  'accommodation deals clayton hotel delegate room rates booking',
+  'accommodation deals clayton hotel delegate room rates booking code hypn120427',
   'full programme schedule published times rooms speakers joint sessions',
   'student early-career rate reduced places first year practice email',
 ];
@@ -44,7 +44,7 @@ const PLAIN_ANSWERS = [
   'Full refunds are available up to 30 days before the conference. A 50% refund applies between 14 and 30 days prior. No refunds are issued within 14 days of the start date. Tickets are fully transferable at no extra charge.',
   'The Saturday evening Gala Dinner is included in the Full 3 Day Pass (€450). It is not part of the Conference Only Pass.',
   'Yes. Clayton Hotel Liffey Valley is fully accessible with step-free access throughout, accessible restrooms, and designated parking. If you have specific accessibility requirements, please contact us in advance and we will ensure appropriate arrangements are in place.',
-  'Delegate room rates are available at the conference venue. Mention the Irish Hypnotherapy Conference 2027 when booking direct with the hotel, or contact us for details of the room block arrangement once confirmed.',
+  'Yes. Book directly with the Clayton Hotel Liffey Valley and use code hypn120427 for exclusive accommodation rates for IHC27 attendees.',
   'Yes. The full 2027 programme is published, with the day, time and room for every session. Small changes are possible before April.',
   `We offer a limited number of reduced-rate places for student hypnotherapists and those in their first year of practice. Please email ${EMAIL} with a brief note on your situation to enquire about availability.`,
 ];
