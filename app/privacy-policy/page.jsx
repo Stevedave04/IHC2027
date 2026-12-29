@@ -18,7 +18,7 @@ export default function Page() {
   <div className="page-header-ghost" aria-hidden="true">Privacy</div>
   <p className="page-eyebrow">Irish Hypnotherapy Conference 2027</p>
   <h1 className="page-title">Privacy<br/><strong style={{fontWeight:'700',fontStyle:'normal'}}>Policy</strong></h1>
-  <p className="page-updated">Updated November 2026</p>
+  <p className="page-updated">Updated December 2026</p>
 </div>
 
 
@@ -70,7 +70,7 @@ export default function Page() {
     <p>We use a small number of service providers to run this site. They handle data only on our behalf:</p>
     <ul className="pp-list">
       <li><strong>Cloudflare</strong> hosts this website and provides the visit statistics described above.</li>
-      <li><strong>FormSubmit</strong> delivers messages from the contact and email update forms to our inbox.</li>
+      <li><strong>Resend</strong> delivers messages from the contact and email update forms to our inbox.</li>
       <li><strong>Stripe</strong> processes ticket orders and card payments.</li>
     </ul>
     <p>Some of these providers are based outside the European Economic Area, including in the United States. Where data is transferred, it is protected by the safeguards those providers have in place under data protection law, such as standard contractual clauses.</p>

@@ -6,10 +6,10 @@ import { isValidEmail, sendForm, CONTACT_EMAIL } from '../../lib/contact';
 const MESSAGES = {
   invalid: 'Please enter a valid email address, for example name@example.com.',
   done: 'Thank you, you are on the list.',
-  error: `Sorry, that did not send. Please try again or email ${CONTACT_EMAIL}.`,
+  error: `Sorry, we could not confirm your sign-up. Please email ${CONTACT_EMAIL} instead.`,
 };
 
-export default function NewsletterForm({ id = 'newsletter-email', label = 'Subscribe', subject = 'IHC 2027 - Newsletter signup', className = 'cta-form', style }) {
+export default function NewsletterForm({ id = 'newsletter-email', label = 'Subscribe', subject = 'Newsletter signup', className = 'cta-form', style }) {
   const [state, setState] = useState('idle'); // idle | invalid | busy | done | error
   const inputRef = useRef(null);
   const honeyRef = useRef(null);
@@ -26,7 +26,7 @@ export default function NewsletterForm({ id = 'newsletter-email', label = 'Subsc
     if (honeyRef.current?.value) return;
     setState('busy');
     try {
-      await sendForm({ email: email.trim(), _subject: subject, form: 'newsletter' });
+      await sendForm({ email: email.trim(), subject, form: 'newsletter' });
       inputRef.current.value = '';
       setState('done');
     } catch {

@@ -111,7 +111,7 @@ export default function Page() {
             <span className="blog-newsletter-label">Stay Informed</span>
             <h2>Never miss an update</h2>
             <p>Conference news, speaker announcements, and early-access offers, straight to your inbox.</p>
-            <NewsletterForm className="newsletter-form" id="blog-email" subject="IHC 2027 - Newsletter signup (blog)" />
+            <NewsletterForm className="newsletter-form" id="blog-email" subject="Newsletter signup (blog)" />
           </div>
         </div>
       </main>

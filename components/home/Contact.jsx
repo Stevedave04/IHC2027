@@ -43,7 +43,7 @@ export default function Contact() {
     try {
       await sendForm({
         ...values,
-        _subject: 'IHC 2027 - ' + (String(data.get('subject') || '').trim() || 'Contact form enquiry'),
+        subject: String(data.get('subject') || '').trim(),
         form: 'contact',
       });
       form.reset();
@@ -95,22 +95,22 @@ export default function Contact() {
               <div className="contact-row">
                 <div className="contact-field">
                   <label htmlFor="cf-name">Name</label>
-                  <input id="cf-name" name="name" className="contact-input" type="text" placeholder="Your name" required autoComplete="name" {...fieldProps('name')} />
+                  <input id="cf-name" name="name" maxLength={120} className="contact-input" type="text" placeholder="Your name" required autoComplete="name" {...fieldProps('name')} />
                   <FieldError name="name" />
                 </div>
                 <div className="contact-field">
                   <label htmlFor="cf-email">Email</label>
-                  <input id="cf-email" name="email" className="contact-input" type="email" placeholder="your@email.com" required autoComplete="email" {...fieldProps('email')} />
+                  <input id="cf-email" name="email" maxLength={254} className="contact-input" type="email" placeholder="your@email.com" required autoComplete="email" {...fieldProps('email')} />
                   <FieldError name="email" />
                 </div>
               </div>
               <div className="contact-field">
                 <label htmlFor="cf-subject">Subject</label>
-                <input id="cf-subject" name="subject" className="contact-input" type="text" placeholder="How can we help?" />
+                <input id="cf-subject" name="subject" maxLength={150} className="contact-input" type="text" placeholder="How can we help?" />
               </div>
               <div className="contact-field">
                 <label htmlFor="cf-message">Message</label>
-                <textarea id="cf-message" name="message" className="contact-input" placeholder="Your message…" required {...fieldProps('message')}></textarea>
+                <textarea id="cf-message" name="message" maxLength={8000} className="contact-input" placeholder="Your message…" required {...fieldProps('message')}></textarea>
                 <FieldError name="message" />
               </div>
               <input type="text" name="_honey" tabIndex={-1} autoComplete="off" aria-hidden="true" style={{ position: 'absolute', left: '-9999px' }} />
@@ -119,7 +119,7 @@ export default function Contact() {
               </button>
               <p className={`form-status${state === 'error' ? ' is-error' : ''}`} role={state === 'error' ? 'alert' : 'status'}>
                 {state === 'done' && 'Thank you, your message has been sent. We will be in touch shortly.'}
-                {state === 'error' && `Sorry, your message did not send. Please try again or email ${EMAIL}.`}
+                {state === 'error' && `Sorry, we could not confirm that your message was sent. Please email ${EMAIL} instead.`}
               </p>
             </form>
           </div>
