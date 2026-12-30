@@ -36,6 +36,8 @@ export const metadata = {
     images: [OG_IMAGE],
   },
   twitter: { card: 'summary_large_image', images: [OG_IMAGE.url] },
+  // Google Search Console ownership check: keep this in place or access is lost
+  verification: { google: '_ULmoiAD3HxvnEwZUNh72DFEP9jGfcjBw_Vy_evsr7A' },
 };
 
 export default function RootLayout({ children }) {
