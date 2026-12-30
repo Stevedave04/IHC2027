@@ -7,6 +7,7 @@ import ScrollTop from '../components/shared/ScrollTop';
 import MobileTicketBar from '../components/shared/MobileTicketBar';
 import CookieConsent from '../components/shared/CookieConsent';
 import { BASE, SITE_URL, OG_IMAGE } from '../lib/site';
+import { SPEAKER_COUNT } from '../lib/event';
 
 // Fonts are downloaded at build time and served from this site, so no
 // request goes to Google when a page loads.
@@ -25,7 +26,7 @@ export const metadata = {
     template: '%s | IHC 2027',
   },
   description:
-    "Ireland's hypnotherapy conference: three days of training with 40+ international speakers, workshops and the gala awards dinner. Dublin, 16 to 18 April 2027.",
+    `Ireland's hypnotherapy conference: three days of training with ${SPEAKER_COUNT} international speakers, workshops and the gala awards dinner. Dublin, 16 to 18 April 2027.`,
   icons: {
     icon: [{ url: `${BASE}/favicon-48.png`, sizes: '48x48', type: 'image/png' }],
     apple: [{ url: `${BASE}/apple-touch-icon.png` }],

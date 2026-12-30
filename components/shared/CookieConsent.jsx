@@ -49,7 +49,7 @@ export default function CookieConsent() {
       <h2 className="cookie-title" id="cookie-title">May we count your visit?</h2>
       <p>
         With your permission, we use Google Analytics cookies to see how people use this site.
-        The site works the same either way. <Link href="/privacy-policy#cookies">Read more</Link>
+        The site works the same either way. <Link href="/privacy-policy#cookies">Read our cookie policy</Link>
       </p>
       <div className="cookie-actions">
         <button type="button" onClick={choose(DECLINED)}>Decline</button>

@@ -19,7 +19,7 @@ import Accommodation from '../components/home/Accommodation';
 import Faq from '../components/home/Faq';
 import Contact from '../components/home/Contact';
 import { SITE_URL, OG_IMAGE } from '../lib/site';
-import { TICKETS } from '../lib/event';
+import { SPEAKER_COUNT, TICKETS } from '../lib/event';
 import { SPEAKERS } from '../lib/speakers';
 import { buildProgramme } from '../lib/programme';
 
@@ -51,7 +51,7 @@ const EVENT_LD = {
   },
   image: [`${BASE}/og-2027.jpg`],
   description:
-    "Ireland's hypnotherapy conference: three days of training with 40+ international speakers, workshops and the gala awards dinner. Dublin, 16 to 18 April 2027.",
+    `Ireland's hypnotherapy conference: three days of training with ${SPEAKER_COUNT} international speakers, workshops and the gala awards dinner. Dublin, 16 to 18 April 2027.`,
   offers: TICKETS.map(t => ({
     '@type': 'Offer', name: t.name, price: String(t.price), priceCurrency: 'EUR', url: t.url,
     availability: 'https://schema.org/InStock', validFrom: '2026-01-01',

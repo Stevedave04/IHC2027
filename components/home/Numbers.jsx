@@ -4,7 +4,7 @@ import { useEffect, useRef } from 'react';
 import { prefersReducedMotion } from '../../lib/motion';
 import { SPEAKER_COUNT, ATTENDEE_COUNT, YEARS_RUNNING } from '../../lib/event';
 
-/** '40+' -> { value: 40, suffix: '+' } */
+/** '50+' -> { value: 50, suffix: '+' } */
 const split = figure => ({ value: parseInt(figure, 10), suffix: String(figure).replace(/^\d+/, '') });
 
 const STATS = [

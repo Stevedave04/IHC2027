@@ -1,4 +1,5 @@
 import { webpSources, PHOTO_WIDTHS } from '../../lib/images';
+import { SPEAKER_COUNT } from '../../lib/event';
 
 export default function About() {
   return (
@@ -30,10 +31,10 @@ export default function About() {
         You work hard at your practice. The training you deserve is harder to find.
       </h2>
       <p className="about-body reveal">
-        World-class training, honest peer conversation, and access to the researchers pushing this field forward, that is harder to find than it should be. IHC 2027 is where Irish practitioners come to close that gap. Three days, 40+ international speakers, and a community that understands exactly what you do.
+        World-class training, honest peer conversation, and access to the researchers pushing this field forward, that is harder to find than it should be. IHC 2027 is where Irish practitioners come to close that gap. Three days, {SPEAKER_COUNT} international speakers, and a community that understands exactly what you do.
       </p>
       <p className="about-body reveal">
-        The 2027 theme is <strong>Empowering Connections, Advancing Expertise, Embracing Clarity</strong>: our most ambitious programme to date, with more than 40 speakers across up to four rooms.
+        The 2027 theme is <strong>Empowering Connections, Advancing Expertise, Embracing Clarity</strong>: our most ambitious programme to date, with {SPEAKER_COUNT} speakers across up to four rooms.
       </p>
       <div className="about-pillars">
         <div className="pillar-row reveal">
