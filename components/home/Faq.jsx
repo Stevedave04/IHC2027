@@ -17,7 +17,7 @@ const ITEMS = [
     <>The Saturday evening Gala Dinner is included in the Full 3 Day Pass (€450). It is not part of the Conference Only Pass.</>],
   ['Is the venue fully accessible?',
     <>Yes. Clayton Hotel Liffey Valley is fully accessible with step-free access throughout, accessible restrooms, and designated parking. If you have specific accessibility requirements, please contact us in advance and we will ensure appropriate arrangements are in place.</>],
-  ['Are there accommodation deals at the Clayton Hotel?',
+  ['Are there accommodation deals at the Clayton Hotel Liffey Valley?',
     <>Yes. Book directly with the Clayton Hotel Liffey Valley and use code hypn120427 for exclusive accommodation rates for IHC27 attendees.</>],
   ['Is the full programme available?',
     <>Yes. The full 2027 programme is published, with the day, time and room for every session. See the <Link href="/programme">programme page</Link> or <Link href="/speakers">browse all speakers</Link>. Small changes are possible before April.</>],

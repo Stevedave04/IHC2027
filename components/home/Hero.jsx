@@ -18,7 +18,11 @@ export default function Hero() {
         <img width="160" height="150" src={LOGO_SRC} alt="Irish Hypnotherapy Conference" fetchPriority="high" />
       </div>
 
-      <p className="hero-eyebrow">16–18 April 2027 &ensp;·&ensp; Clayton Hotel, Dublin</p>
+      <p className="hero-eyebrow">
+        <span>16–18 April 2027</span>{' '}
+        <span className="hero-eyebrow-dot" aria-hidden="true">&ensp;·&ensp;</span>{' '}
+        <span>Clayton Hotel Liffey Valley, Dublin</span>
+      </p>
       <h1 className="hero-title" id="hero-hl">
         <span className="hero-line"><span className="hero-line-inner">The three days</span></span>
         <span className="hero-line"><span className="hero-line-inner">that reshape</span></span>
