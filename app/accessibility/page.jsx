@@ -54,7 +54,7 @@ export default function Page() {
               <li>Forms have labels on every field and explain any errors in words.</li>
               <li>Pages work on screens as narrow as 320 pixels without scrolling sideways.</li>
               <li>If your device is set to reduce motion, animations are switched off. The rotating testimonials can be paused.</li>
-              <li>The site sets no cookies, so there are no pop-ups or banners to dismiss.</li>
+              <li>The only banner asks about analytics cookies. It can be answered with a keyboard, does not block the page and stays away once you choose.</li>
             </ul>
           </article>
 

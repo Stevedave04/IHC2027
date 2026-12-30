@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { LOGO_SRC } from '../../lib/images';
+import CookieSettingsButton from './CookieSettingsButton';
 
 /** Current year, set each time the site is built. */
 const COPYRIGHT_YEAR = new Date().getFullYear();
@@ -45,9 +46,7 @@ export default function Footer() {
             <ul className="footer-links">
               <li><Link href="/blog">Blog</Link></li>
               <li>
-                <a href="https://irishhypnotherapyconference.ie/gallery/" rel="noopener">
-                  Gallery (2026)
-                </a>
+                <Link href="/#gallery">Gallery</Link>
               </li>
               <li><Link href="/workshops">Workshops</Link></li>
               <li><Link href="/#contact">Contact Us</Link></li>
@@ -62,6 +61,7 @@ export default function Footer() {
             <li><Link href="/refund-policy">Refund Policy</Link></li>
             <li><Link href="/code-of-conduct">Code of Conduct</Link></li>
             <li><Link href="/accessibility">Accessibility</Link></li>
+            <li><CookieSettingsButton /></li>
           </ul>
         </div>
       </div>

@@ -5,6 +5,7 @@ import Footer from '../components/shared/Footer';
 import RevealManager from '../components/shared/RevealManager';
 import ScrollTop from '../components/shared/ScrollTop';
 import MobileTicketBar from '../components/shared/MobileTicketBar';
+import CookieConsent from '../components/shared/CookieConsent';
 import { BASE, SITE_URL, OG_IMAGE } from '../lib/site';
 
 // Fonts are downloaded at build time and served from this site, so no
@@ -48,6 +49,7 @@ export default function RootLayout({ children }) {
       </head>
       <body>
         <a className="skip-link" href="#main">Skip to content</a>
+        <CookieConsent />
         <Nav />
         {children}
         <Footer />

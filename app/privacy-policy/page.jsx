@@ -48,20 +48,23 @@ export default function Page() {
   <article className="pp-section">
     <span className="pp-section-num">03</span>
     <h2>Our Legal Basis</h2>
-    <p>We rely on your consent to send you email updates, on our legitimate interest in answering the enquiries and applications you send us, and on the contract between us when you buy a ticket. Where the law requires us to keep records, such as accounts, we rely on that legal obligation.</p>
+    <p>We rely on your consent to send you email updates and to use Google Analytics, on our legitimate interest in answering the enquiries and applications you send us, and on the contract between us when you buy a ticket. Where the law requires us to keep records, such as accounts, we rely on that legal obligation.</p>
   </article>
 
   <article className="pp-section">
     <span className="pp-section-num">04</span>
-    <h2>Cookies</h2>
-    <p>This website does not set any cookies and does not use advertising or tracking technologies, so there is no cookie banner.</p>
+    <h2 id="cookies">Cookies</h2>
+    <p>This website sets cookies only if you accept them. If you press Accept on our banner, Google Analytics sets cookies whose names start with <strong>_ga</strong>. They recognise your browser on later visits and last for up to six months. If you decline, they are not set and Google Analytics does not load.</p>
+    <p>We save your choice in your browser for six months so that we do not have to ask on every page. You can change it at any time with the Cookie settings button at the foot of every page. If you switch to Decline, we stop measuring and delete the analytics cookies.</p>
+    <p>We do not use advertising cookies.</p>
     <p>The Stripe checkout page is a separate site run by Stripe. It uses the cookies needed to complete and secure your payment, as set out in Stripe&rsquo;s own privacy policy.</p>
   </article>
 
   <article className="pp-section">
     <span className="pp-section-num">05</span>
     <h2>Analytics</h2>
-    <p>This site uses Cloudflare Web Analytics to count visits and see which pages are useful. It does not use cookies, does not track you across other websites and does not collect personal data such as your name or email address.</p>
+    <p><strong>Google Analytics.</strong> If you accept, Google Analytics tells us which pages people visit, how they found us, what type of device they use and roughly where they are. We have turned off its advertising features. We do not send it your name, your email address or anything you type into our forms.</p>
+    <p><strong>Cloudflare Web Analytics.</strong> We also use this to count visits and see which pages are useful. It does not use cookies, does not track you across other websites and does not collect personal data such as your name or email address.</p>
   </article>
 
   <article className="pp-section">
@@ -69,7 +72,8 @@ export default function Page() {
     <h2>Who Handles Data for Us</h2>
     <p>We use a small number of service providers to run this site. They handle data only on our behalf:</p>
     <ul className="pp-list">
-      <li><strong>Cloudflare</strong> hosts this website and provides the visit statistics described above.</li>
+      <li><strong>Cloudflare</strong> hosts this website and provides the cookie-free visit statistics described above.</li>
+      <li><strong>Google</strong> provides Google Analytics, only if you accept it.</li>
       <li><strong>Resend</strong> delivers messages from the contact and email update forms to our inbox.</li>
       <li><strong>Stripe</strong> processes ticket orders and card payments.</li>
     </ul>
