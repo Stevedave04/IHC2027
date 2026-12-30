@@ -41,7 +41,7 @@ const PHOTOS = [
 
 export default function Gallery() {
   return (
-    <section className="gallery-section light-section" aria-labelledby="gallery-hl">
+    <section id="gallery" className="gallery-section light-section" aria-labelledby="gallery-hl">
       <div className="section-wrap">
         <div className="eyebrow reveal">From IHC 2025</div>
         <h2 className="reveal" id="gallery-hl" style={{ fontSize: 'clamp(2.5rem,5vw,5rem)', fontWeight: 300, fontStyle: 'italic', lineHeight: 1, letterSpacing: '-.02em', color: 'var(--text)', marginBottom: '.5rem' }}>
