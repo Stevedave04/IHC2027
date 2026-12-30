@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import SpeakerDirectory from '../../components/speakers/SpeakerDirectory';
 import { SPEAKERS } from '../../lib/speakers';
+import { INTERVIEWS } from '../../lib/interviews';
 import './speakers.css';
 import { OG_IMAGE } from '../../lib/site';
 import { SPEAKER_COUNT } from '../../lib/event';
@@ -29,7 +30,7 @@ export default function SpeakersPage() {
             to practitioners presenting for the first time. Every session's day, time and room is on the
             speaker's page and in the <Link href="/programme">full programme</Link>.
           </p>
-          <SpeakerDirectory speakers={SPEAKERS.map(({ bio, ...rest }) => rest)} />
+          <SpeakerDirectory speakers={SPEAKERS.map(({ bio, ...rest }) => ({ ...rest, hasInterview: rest.slug in INTERVIEWS }))} />
         </div>
       </main>
     </>

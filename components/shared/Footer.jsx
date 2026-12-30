@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { LOGO_SRC } from '../../lib/images';
+import { SOCIAL_LINKS } from '../../lib/social';
 import CookieSettingsButton from './CookieSettingsButton';
 
 /** Current year, set each time the site is built. */
@@ -21,6 +22,11 @@ export default function Footer() {
               Ireland&rsquo;s premier gathering for hypnotherapy professionals. Advancing the science
               and art of hypnotherapy through world-class education, community and connection.
             </p>
+            <ul className="footer-social" aria-label="Follow the conference">
+              {SOCIAL_LINKS.map(({ label, url }) => (
+                <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{label}</a></li>
+              ))}
+            </ul>
           </div>
           <div>
             <h2 className="footer-col-title">Conference</h2>

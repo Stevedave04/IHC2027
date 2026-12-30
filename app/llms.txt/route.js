@@ -1,6 +1,7 @@
 import { SITE_URL } from '../../lib/site';
 import { CONTACT_EMAIL } from '../../lib/contact';
 import { POSTS } from '../../lib/posts';
+import { INTERVIEW_PLAYLIST, FACEBOOK_PAGE } from '../../lib/social';
 import { SPEAKER_COUNT, ATTENDEE_COUNT, TICKETS } from '../../lib/event';
 
 export const dynamic = 'force-static';
@@ -28,6 +29,8 @@ export function GET() {
 - Tickets, booked through Stripe checkout:
   - ${passes}
 - Contact: ${CONTACT_EMAIL}
+- Speaker interviews on YouTube: ${INTERVIEW_PLAYLIST}
+- Facebook: ${FACEBOOK_PAGE}
 - Language and region: English, Ireland (en-IE). Prices in euro.
 
 ## Main pages

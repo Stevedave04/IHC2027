@@ -54,9 +54,10 @@ export default function Page() {
   <article className="pp-section">
     <span className="pp-section-num">04</span>
     <h2 id="cookies">Cookies</h2>
-    <p>This website sets cookies only if you accept them. If you press Accept on our banner, Google Analytics sets cookies whose names start with <strong>_ga</strong>. They recognise your browser on later visits and last for up to six months. If you decline, they are not set and Google Analytics does not load.</p>
+    <p>This website sets its own cookies only if you accept them. If you press Accept on our banner, Google Analytics sets cookies whose names start with <strong>_ga</strong>. They recognise your browser on later visits and last for up to six months. If you decline, they are not set and Google Analytics does not load.</p>
     <p>We save your choice in your browser for six months so that we do not have to ask on every page. You can change it at any time with the Cookie settings button at the foot of every page. If you switch to Decline, we stop measuring and delete the analytics cookies.</p>
     <p>We do not use advertising cookies.</p>
+    <p>Speaker interviews are hosted on YouTube, which is owned by Google. Nothing loads from YouTube until you press play. When you do, YouTube receives your IP address and may store data on your device, as set out in Google&rsquo;s own privacy policy.</p>
     <p>The Stripe checkout page is a separate site run by Stripe. It uses the cookies needed to complete and secure your payment, as set out in Stripe&rsquo;s own privacy policy.</p>
   </article>
 

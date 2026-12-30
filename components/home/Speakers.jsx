@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { webpSources, SPEAKER_WIDTHS } from '../../lib/images';
 import { SPEAKER_COUNT } from '../../lib/event';
+import { INTERVIEW_COUNT } from '../../lib/interviews';
 import { SPEAKERS, KEYNOTES, getSpeaker, initials } from '../../lib/speakers';
 
 /** Names shown in the homepage roster strip, in display order. */
@@ -52,6 +53,9 @@ export default function Speakers() {
             </Link>
           </li>
         </ul>
+        <p className="speakers-interviews reveal">
+          Hear from them first. <Link href="/speakers#interviews">Watch {INTERVIEW_COUNT} speaker interviews</Link>
+        </p>
       </div>
     </section>
   );

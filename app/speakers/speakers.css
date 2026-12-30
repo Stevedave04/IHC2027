@@ -60,6 +60,12 @@
   font-family:var(--f-sans);font-size:.72rem;font-weight:700;font-style:normal;letter-spacing:.16em;text-transform:uppercase;
   padding:.3rem .65rem;background:var(--gold);color:var(--emerald);
 }
+.spk-video{
+  position:absolute;bottom:.6rem;left:.6rem;
+  font-family:var(--f-sans);font-size:.72rem;font-weight:600;font-style:normal;
+  padding:.3rem .6rem;background:var(--emerald);color:#fff;
+}
+#interviews{scroll-margin-top:7rem}
 .spk-slot{font-size:.72rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-text);margin-bottom:.4rem}
 .spk-name{font-family:var(--f-sans);font-size:1.1rem;font-weight:600;color:var(--text);line-height:1.25;margin-bottom:.35rem}
 .spk-session{font-size:.86rem;line-height:1.5;color:var(--muted)}
@@ -86,7 +92,30 @@
 .prof-note{font-size:.78rem;color:rgba(255,255,255,.68);margin-top:1.5rem}
 .prof-note + .prof-note{margin-top:.5rem}
 .prof-note a{color:var(--gold-text);border-bottom:1px solid var(--gold-rule)}
+.prof-video{margin-top:2.5rem}
+.prof-video .prof-label{font-family:var(--f-sans)}
+.prof-video-frame{position:relative;aspect-ratio:16/9;overflow:hidden;background:var(--emerald)}
+.prof-video-frame iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.prof-video-play{display:block;width:100%;height:100%;border:0;padding:0;background:none;color:#fff;text-align:left;cursor:pointer}
+.prof-video-play img{position:absolute;top:0;right:0;width:46%;height:100%;object-fit:cover;object-position:center 20%;transition:transform .6s var(--ease)}
+.prof-video-play::after{content:'';position:absolute;top:0;bottom:0;right:0;width:46.5%;background:linear-gradient(to right,var(--emerald),transparent 55%)}
+.prof-video-play:hover img{transform:scale(1.03)}
+.prof-video-text{position:absolute;z-index:1;left:0;top:0;bottom:0;width:60%;padding:1.5rem 0 1.5rem 2.25rem;display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.prof-video-text svg{color:var(--gold);margin-bottom:1.1rem;transition:color .2s}
+.prof-video-play:hover svg{color:var(--gold-light)}
+.prof-video-play:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.prof-video-title{font-family:var(--f);font-size:clamp(1.4rem,3vw,2.1rem);font-style:italic;font-weight:500;line-height:1.1;margin-bottom:.4rem}
+.prof-video-length{font-family:var(--f-sans);font-size:.82rem;color:rgba(255,255,255,.78)}
+.prof-video-note{font-size:.8rem;line-height:1.6;color:var(--muted);margin-top:.75rem}
+.prof-video-note a{color:var(--gold-text);text-decoration:underline;text-underline-offset:3px}
 .prof-actions{display:flex;flex-wrap:wrap;gap:1rem 2rem;align-items:center;margin-top:2.5rem}
+.prof-actions .btn-gold{
+  display:inline-flex;align-items:center;min-height:48px;padding:.8rem 2.2rem;
+  background:var(--gold);color:var(--emerald);
+  font-family:var(--f-sans);font-size:.82rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;
+  transition:background .2s,transform .2s var(--ease);
+}
+.prof-actions .btn-gold:hover{background:var(--gold-light);transform:translateY(-2px)}
 .prof-back{font-size:.72rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);border-bottom:1px solid var(--parchment-3);padding:.7rem 0 .45rem;display:inline-block}
 .prof-back:hover{color:var(--gold-text);border-color:var(--gold)}
 .prof-nav{grid-column:1/-1;display:flex;justify-content:space-between;gap:1rem;border-top:1px solid var(--parchment-3);padding-top:2rem;font-size:.85rem}
@@ -107,4 +136,6 @@
   .spk-name{font-size:.98rem}
   .spk-session{font-size:.8rem}
   .prof-session{padding:1.75rem 1.4rem}
+  .prof-video-text{padding-left:1.25rem}
+  .prof-video-text svg{width:42px;height:42px;margin-bottom:.7rem}
 }

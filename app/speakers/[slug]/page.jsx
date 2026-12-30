@@ -2,6 +2,8 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { SPEAKERS, DAY_LABELS, getSpeaker, initials } from '../../../lib/speakers';
 import { BASE, SITE_URL, OG_IMAGE, metaDescription } from '../../../lib/site';
+import InterviewVideo from '../../../components/speakers/InterviewVideo';
+import { INTERVIEWS, interviewLd } from '../../../lib/interviews';
 import '../speakers.css';
 import { webpSources, SPEAKER_WIDTHS } from '../../../lib/images';
 
@@ -42,6 +44,8 @@ export default async function SpeakerPage({ params }) {
   const prev = SPEAKERS[(idx - 1 + SPEAKERS.length) % SPEAKERS.length];
   const next = SPEAKERS[(idx + 1) % SPEAKERS.length];
 
+  const interview = INTERVIEWS[s.slug];
+
   const personLd = {
     '@context': 'https://schema.org',
     '@type': 'Person',
@@ -55,6 +59,7 @@ export default async function SpeakerPage({ params }) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }} />
+      {interview && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(interviewLd(interview, s.name)) }} />}
       <div className="page-header">
         <div className="page-header-ghost" aria-hidden="true">{initials(s.name)}</div>
         <p className="page-eyebrow">{s.keynote ? 'Joint Session Speaker' : 'Speaker'} · IHC 2027</p>
@@ -90,6 +95,8 @@ export default async function SpeakerPage({ params }) {
               {s.emerging && <p className="prof-note">Part of the Emerging Voices sessions.</p>}
               <p className="prof-note">Small changes to the programme are possible before April. <Link href="/programme">See the full programme</Link>.</p>
             </section>
+
+            {interview && <InterviewVideo video={interview} name={s.name} photo={s.photo} />}
 
             <div className="prof-actions">
               <Link href="/#tickets" className="btn-gold">Get Tickets</Link>

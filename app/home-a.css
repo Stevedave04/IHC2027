@@ -531,3 +531,6 @@
 @keyframes hero-logo{from{opacity:0;transform:scale(.85)}}
 @keyframes hero-line{from{opacity:0;transform:translateY(110%)}}
 @keyframes hero-fade{from{opacity:0}}
+
+.speakers-interviews{margin-top:2.5rem;text-align:center;font-size:1.05rem;color:var(--muted)}
+.speakers-interviews a{color:var(--gold-text);font-weight:600;text-decoration:underline;text-underline-offset:4px}

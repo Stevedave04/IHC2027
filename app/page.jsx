@@ -21,6 +21,7 @@ import Contact from '../components/home/Contact';
 import { SITE_URL, OG_IMAGE } from '../lib/site';
 import { SPEAKER_COUNT, TICKETS } from '../lib/event';
 import { SPEAKERS } from '../lib/speakers';
+import { ALL_EVENTS_LISTING, FACEBOOK_PAGE, YOUTUBE_CHANNEL } from '../lib/social';
 import { buildProgramme } from '../lib/programme';
 
 export const metadata = {
@@ -34,6 +35,7 @@ const EVENT_LD = {
   '@context': 'https://schema.org',
   '@type': 'Event',
   name: 'Irish Hypnotherapy Conference 2027',
+  sameAs: ALL_EVENTS_LISTING,
   startDate: '2027-04-16T09:00:00+01:00',
   endDate: '2027-04-18T17:00:00+01:00',
   eventStatus: 'https://schema.org/EventScheduled',
@@ -57,7 +59,7 @@ const EVENT_LD = {
     availability: 'https://schema.org/InStock', validFrom: '2026-01-01',
   })),
   performer: SPEAKERS.map(s => ({ '@type': 'Person', name: s.name, url: `${BASE}/speakers/${s.slug}` })),
-  organizer: { '@type': 'Organization', name: 'Irish Hypnotherapy Conference', url: 'https://irishhypnotherapyconference.ie', founder: { '@type': 'Person', name: 'John Scanlon' } },
+  organizer: { '@type': 'Organization', name: 'Irish Hypnotherapy Conference', url: 'https://irishhypnotherapyconference.ie', sameAs: [FACEBOOK_PAGE, YOUTUBE_CHANNEL], founder: { '@type': 'Person', name: 'John Scanlon' } },
 };
 
 export default function Home() {

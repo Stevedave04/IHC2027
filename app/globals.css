@@ -152,6 +152,9 @@ footer{
 .footer-links{list-style:none;display:flex;flex-direction:column;gap:.7rem}
 .footer-links a{font-size:.9rem;font-weight:400;color:rgba(255,255,255,.7);transition:color .2s}
 .footer-links a:hover{color:#fff}
+.footer-social{list-style:none;display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;margin-top:1.25rem}
+.footer-social a{display:inline-block;padding:.4rem 0;font-family:var(--f-sans);font-size:.88rem;color:rgba(255,255,255,.8);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:5px;transition:color .2s}
+.footer-social a:hover{color:#fff}
 .footer-bottom{
   display:flex;align-items:center;justify-content:space-between;
   flex-wrap:wrap;gap:1rem;
