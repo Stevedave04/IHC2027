@@ -35,6 +35,8 @@ export async function generateMetadata({ params }) {
   };
 }
 
+const paragraphs = bio => bio.split('\n\n');
+
 export default async function SpeakerPage({ params }) {
   const { slug } = await params;
   const s = getSpeaker(slug);
@@ -50,8 +52,9 @@ export default async function SpeakerPage({ params }) {
     '@context': 'https://schema.org',
     '@type': 'Person',
     name: s.name,
-    description: s.bio,
+    description: paragraphs(s.bio).length > 1 ? summary(s) : s.bio,
     ...(s.site ? { url: `https://${s.site}` } : {}),
+    ...(s.links ? { sameAs: s.links.map(l => l.url) } : {}),
     ...(s.photo ? { image: `${SITE_URL}${BASE}${s.photo}` } : {}),
     performerIn: { '@type': 'Event', name: 'Irish Hypnotherapy Conference 2027', startDate: '2027-04-16' },
   };
@@ -75,11 +78,20 @@ export default async function SpeakerPage({ params }) {
 
           <div>
             <p className="prof-label">About</p>
-            <p className="prof-bio">{s.bio}</p>
+            <div className="prof-bio">
+              {paragraphs(s.bio).map(text => <p key={text}>{text}</p>)}
+            </div>
             {s.site && (
               <a className="prof-site" href={`https://${s.site}`} target="_blank" rel="noopener noreferrer">
                 {s.site} <span aria-hidden="true">↗</span>
               </a>
+            )}
+            {s.links && (
+              <ul className="prof-links" aria-label={`Follow ${s.name}`}>
+                {s.links.map(({ label, url }) => (
+                  <li key={url}><a href={url} target="_blank" rel="noopener noreferrer">{label}</a></li>
+                ))}
+              </ul>
             )}
 
             <section className="prof-session" aria-labelledby="prof-session-hl">
